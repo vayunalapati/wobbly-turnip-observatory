@@ -4,7 +4,7 @@ Interactive restaurant directories for San Francisco, New York City, and Mexico 
 
 [San Francisco](https://vayunalapati.github.io/wobbly-turnip-observatory/) · [New York City](https://vayunalapati.github.io/wobbly-turnip-observatory/nyc.html) · [Mexico City restaurants](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city.html) · [Mexico City itinerary & map](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city/)
 
-On phones, restaurants appear as cards with a list/map switch and collapsible filters. Lists show 50 entries per page; the map always includes every matching location. Select a restaurant name to open it on the map.
+On phones, a full-width search, compact score cards, and a native filter sheet keep browsing compact. List/map switching and the city picker stay easy to reach. Lists show 50 entries per page. Addresses, source matching evidence, and review links are available under Details & links. Select a restaurant name to focus it on the map; tapping an individual pin preserves the map view. Nearby locations form clusters that expand when tapped.
 
 ## Data
 
@@ -15,11 +15,11 @@ Each record includes source links and Google lookup timestamps. Ratings are a sn
 
 NYC boroughs use source ZIP codes and city labels, with four source-linked corrections. Restaurant names, addresses, scores, and prices come from The Infatuation. Google matches use name and address or nearby coordinates; individually verified exceptions include their evidence links.
 
-Map UI: [Leaflet](https://leafletjs.com/). Map tiles and data: [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+Restaurant maps: [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) with [OpenFreeMap](https://openfreemap.org/) vector tiles, with OpenMapTiles and OpenStreetMap attribution on the map. The map library loads when the Map view is first opened. No API key is required. Itinerary pages keep their existing map providers.
 
 ## Hosting
 
-Static HTML and JSON, with no build step or backend. GitHub Pages publishes the root of the main branch. To update the site, commit the revised city HTML and corresponding JSON data files.
+Static HTML and JSON, with no build step or backend. GitHub Pages publishes the root of the main branch. Restaurant views share restaurant-app.js and restaurant-styles.css. To update the site, commit the revised HTML, shared assets, and any updated JSON snapshots. Run the restaurant interaction checks with `node tests/restaurant-app.mjs`.
 
 ## Mexico City itinerary
 

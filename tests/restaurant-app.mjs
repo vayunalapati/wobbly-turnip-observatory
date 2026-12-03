@@ -1,0 +1,50 @@
+// node tests/restaurant-app.mjs — exercise the production script without network access.
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const source=fs.readFileSync(new URL('../restaurant-app.js',import.meta.url),'utf8');
+for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json'],['nyc.html','infatuation-nyc-google-restaurants.json'],['mexico-city.html','infatuation-mexico-city-google-restaurants.json']]){
+  const html=fs.readFileSync(new URL('../'+file,import.meta.url),'utf8');
+  const rows=JSON.parse(html.match(/<script id="data" type="application\/json">(.*?)<\/script>/s)[1]);
+  assert.deepEqual(rows,JSON.parse(fs.readFileSync(new URL('../'+datafile,import.meta.url),'utf8')).restaurants);
+  const nodes=new Map();
+  const node=(id,value='')=>({id,value,textContent:'',innerHTML:'',dataset:{},listeners:{},open:false,addEventListener(type,fn){this.listeners[type]=fn},setAttribute(){},scrollIntoView(){},showModal(){this.open=true},close(){this.open=false},classList:{add(){},remove(){}},querySelector(){return node('button')}});
+  for(const match of html.matchAll(/\bid="([^"]+)"/g))nodes.set(match[1],node(match[1]));
+  for(const match of html.matchAll(/<input\b[^>]*\bid="([^"]+)"[^>]*>/g))nodes.get(match[1]).value=match[0].match(/\bvalue="([^"]*)"/)?.[1]??'';
+  for(const match of html.matchAll(/<select\b[^>]*\bid="([^"]+)"[^>]*>(.*?)<\/select>/gs)){
+    const options=[...match[2].matchAll(/<option\b([^>]*)>(.*?)<\/option>/gs)];
+    const selected=options.find(m=>/\bselected\b/.test(m[1]))??options[0];
+    nodes.get(match[1]).value=selected[1].match(/\bvalue="([^"]*)"/)?.[1]??selected[2];
+  }
+  nodes.get('data').textContent=JSON.stringify(rows);
+  nodes.get('app').dataset.center=html.match(/data-center='([^']+)'/)[1];
+  const pager=[-1,1].map(n=>Object.assign(node('pager'),{dataset:{page:String(n)}}));
+  const views=['list','map'].map(view=>Object.assign(node('view'),{dataset:{view}}));
+  const status=node('status'),pagination=node('pagination'),mapCard=node('map-card');
+  const ctx={console,setTimeout:fn=>{fn();return 0},clearTimeout(){},window:{location:{},matchMedia:()=>({matches:true})},document:{getElementById(id){if(!nodes.has(id)&&id.startsWith('row-'))nodes.set(id,node(id));return nodes.get(id)},querySelectorAll:s=>s==='[data-page]'?pager:s==='[data-view]'?views:[],querySelector:s=>s==='.page-status'?status:s==='.pagination'?pagination:s==='.map-card'?mapCard:null}};
+  vm.createContext(ctx);vm.runInContext(source,ctx);
+  const count=()=>Number(nodes.get('count').textContent.split(' ')[0].replaceAll(',',''));
+  const displayed=()=>[...nodes.get('body').innerHTML.matchAll(/<tr role="row" id="row-([^"]+)"/g)].map(m=>m[1]);
+  const input=(id,value)=>{nodes.get(id).value=value;nodes.get(id).listeners.input()};
+  const reset=()=>nodes.get('reset-filters').listeners.click();
+  const scope=rows.filter(r=>file!=='nyc.html'||r.is_city);
+  assert.equal(count(),scope.length);assert.equal(displayed().length,50);
+  const first=displayed();pager[1].listeners.click();assert.match(status.textContent,/^51–100/);assert.ok(!displayed().some(id=>first.includes(id)));pager[0].listeners.click();assert.deepEqual(displayed(),first);
+  input('reviews','100');input('max-reviews','500');assert.equal(count(),scope.filter(r=>r.google_reviews!==null&&r.google_reviews>=100&&r.google_reviews<=500).length);
+  input('reviews','501');assert.equal(count(),0);input('reviews','0');input('max-reviews','0');assert.equal(count(),scope.filter(r=>r.google_reviews===0).length);
+  input('max-reviews','');assert.equal(count(),scope.length);input('q','zzzz-no-such-restaurant');assert.equal(count(),0);assert.match(nodes.get('body').innerHTML,/No matching/);reset();assert.equal(count(),scope.length);
+  nodes.get('open-filters').listeners.click();assert.equal(nodes.get('filters').open,true);nodes.get('close-filters').listeners.click();assert.equal(nodes.get('filters').open,false);
+  if(nodes.has('borough')){const area=file==='nyc.html'?'Brooklyn':'Roma';input('borough',area);assert.equal(count(),scope.filter(r=>r.borough===area).length);reset()}
+  let cameraMoves=0,sourceUpdates=0,selectedData;
+  ctx.fakeMap={resize(){},easeTo(){cameraMoves++},fitBounds(){cameraMoves++},getSource:id=>({setData(value){if(id==='restaurants')sourceUpdates++;else selectedData=value}})};
+  ctx.fakeLib={Popup:class{remove(){}setLngLat(){return this}setHTML(){return this}addTo(){return this}},LngLatBounds:class{extend(){return this}}};
+  vm.runInContext("map=fakeMap;maplibre=fakeLib;mapReady=true;mapSignature=null;el('app').dataset.view='map';updateMap()",ctx);
+  assert.equal(sourceUpdates,1);input('sort','name');assert.equal(sourceUpdates,1,'Sorting must not rebuild the map source');assert.equal(cameraMoves,0);
+  const pick=vm.runInContext('visibleRows[65].id',ctx);ctx.pick=pick;
+  await vm.runInContext('selectRestaurant(pick)',ctx);
+  assert.equal(cameraMoves,0,'Tapping an individual pin must preserve the map view');assert.equal(selectedData.features[0].properties.id,pick);assert.match(status.textContent,/^51–100/);
+  await vm.runInContext('selectRestaurant(pick,true)',ctx);assert.equal(cameraMoves,1,'Selecting from the list should focus its location');assert.equal(nodes.get('app').dataset.view,'map');
+  const cameraBeforeFilter=cameraMoves;input('max-reviews','0');assert.equal(cameraMoves,cameraBeforeFilter,'Filtering must preserve the map view');
+  vm.runInContext("setView('list')",ctx);const updatesBeforeList=sourceUpdates;input('max-reviews','');assert.equal(sourceUpdates,updatesBeforeList,'List filtering should avoid map source work');vm.runInContext("setView('map')",ctx);assert.ok(sourceUpdates>updatesBeforeList);assert.equal(cameraMoves,cameraBeforeFilter);
+  console.log(file+': data preserved; filters, pagination, sheet and map camera behavior passed');
+}
