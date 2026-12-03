@@ -4,10 +4,12 @@ Interactive restaurant directories for San Francisco, New York City, and Mexico 
 
 [San Francisco](https://vayunalapati.github.io/wobbly-turnip-observatory/) · [New York City](https://vayunalapati.github.io/wobbly-turnip-observatory/nyc.html) · [Mexico City restaurants](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city.html) · [Mexico City itinerary & map](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city/)
 
+On phones, restaurants appear as cards with a list/map switch and collapsible filters. Lists show 50 entries per page; the map always includes every matching location. Select a restaurant name to open it on the map.
+
 ## Data
 
-- SF: 2,295 unique review entries across 92 pages of [The Infatuation SF directory](https://www.theinfatuation.com/san-francisco/reviews), with Google lookups on September 27–28, 2026.
-- NYC: 4,737 unique review entries across 190 pages of [The Infatuation New York directory](https://www.theinfatuation.com/new-york/reviews), including 1,785 scored reviews. Google searches include every directory entry. NYC defaults to the five boroughs; the entire directory also includes nearby and other locations.
+- SF: 2,367 unique review entries across 95 pages of [The Infatuation SF directory](https://www.theinfatuation.com/san-francisco/reviews), refreshed December 2, 2026, with a new Google search for every entry. 2,281 entries have a matched Google rating and review count; 86 remain unresolved.
+- NYC: 4,737 unique review entries across 190 pages of [The Infatuation New York directory](https://www.theinfatuation.com/new-york/reviews), including 1,785 scored reviews. Google searches on September 29, 2026 include every directory entry. NYC defaults to the five boroughs; the entire directory also includes nearby and other locations.
 
 Each record includes source links and Google lookup timestamps. Ratings are a snapshot and do not refresh automatically. Unresolved Google matches remain flagged; approximate map locations use Infatuation coordinates. A matched listing without an available rating or review count keeps that field blank. Inclusion does not establish current operating status. Separate reviewed branches remain separate entries.
 
