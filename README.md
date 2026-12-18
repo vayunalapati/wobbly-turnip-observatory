@@ -4,7 +4,7 @@ Interactive restaurant directories for San Francisco, New York City, and Mexico 
 
 [San Francisco](https://vayunalapati.github.io/wobbly-turnip-observatory/) · [New York City](https://vayunalapati.github.io/wobbly-turnip-observatory/nyc.html) · [Tokyo](https://vayunalapati.github.io/wobbly-turnip-observatory/tokyo.html) · [Mexico City restaurants](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city.html) · [Mexico City itinerary & map](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city/)
 
-On phones, a full-width search, compact score cards, and a native filter sheet keep browsing compact. List/map switching and the city picker stay easy to reach. Lists show 50 entries per page. Addresses, source matching evidence, and review links are available under Details & links. Select a restaurant name to focus it on the map; tapping an individual pin preserves the map view. Nearby locations form clusters that expand when tapped.
+On phones, a full-width search, compact score cards, and a native filter sheet keep browsing compact. List/map switching and the city picker stay easy to reach. Lists show 50 entries per page. Addresses, source matching evidence, and review links are available under Details & links. Select a restaurant name to focus it on the map; tapping an individual pin preserves the map view. Nearby locations form clusters that expand when tapped. Individual dots show the view’s primary rating (Tabelog, Infatuation, or Google); clusters show place counts. Click or tap outside a popup to close it. Tokyo Google Maps links search by restaurant name and area.
 
 ## Data
 

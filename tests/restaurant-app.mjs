@@ -9,7 +9,7 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   const payload=JSON.parse(fs.readFileSync(new URL('../'+datafile,import.meta.url),'utf8'));
   const rows=JSON.parse(html.match(/<script id="data" type="application\/json">(.*?)<\/script>/s)[1]);
   assert.deepEqual(rows,JSON.parse(fs.readFileSync(new URL('../'+datafile,import.meta.url),'utf8')).restaurants);
-  const nodes=new Map();
+  const nodes=new Map(),documentListeners={};
   const node=(id,value='')=>({id,value,textContent:'',innerHTML:'',dataset:{},listeners:{},open:false,addEventListener(type,fn){this.listeners[type]=fn},setAttribute(){},scrollIntoView(){},showModal(){this.open=true},close(){this.open=false},classList:{add(){},remove(){}},querySelector(){return node('button')}});
   for(const match of html.matchAll(/\bid="([^"]+)"/g))nodes.set(match[1],node(match[1]));
   for(const match of html.matchAll(/<input\b[^>]*\bid="([^"]+)"[^>]*>/g))nodes.get(match[1]).value=match[0].match(/\bvalue="([^"]*)"/)?.[1]??'';
@@ -20,12 +20,23 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   }
   nodes.get('data').textContent=JSON.stringify(rows);
   nodes.get('app').dataset.source=tokyo?'tabelog':undefined;
+  nodes.get('app').dataset.hasScores=html.match(/data-has-scores="([^"]+)"/)[1];
   nodes.get('app').dataset.center=html.match(/data-center='([^']+)'/)[1];
   const pager=[-1,1].map(n=>Object.assign(node('pager'),{dataset:{page:String(n)}}));
   const views=['list','map'].map(view=>Object.assign(node('view'),{dataset:{view}}));
   const status=node('status'),pagination=node('pagination'),mapCard=node('map-card');
-  const ctx={console,setTimeout:fn=>{fn();return 0},clearTimeout(){},window:{location:{},matchMedia:()=>({matches:true})},document:{getElementById(id){if(!nodes.has(id)&&id.startsWith('row-'))nodes.set(id,node(id));return nodes.get(id)},querySelectorAll:s=>s==='[data-page]'?pager:s==='[data-view]'?views:[],querySelector:s=>s==='.page-status'?status:s==='.pagination'?pagination:s==='.map-card'?mapCard:null}};
+  const ctx={console,setTimeout:fn=>{fn();return 0},clearTimeout(){},window:{location:{},matchMedia:()=>({matches:true})},document:{addEventListener(type,fn){documentListeners[type]=fn},getElementById(id){if(!nodes.has(id)&&id.startsWith('row-'))nodes.set(id,node(id));return nodes.get(id)},querySelectorAll:s=>s==='[data-page]'?pager:s==='[data-view]'?views:[],querySelector:s=>s==='.page-status'?status:s==='.pagination'?pagination:s==='.map-card'?mapCard:null}};
   vm.createContext(ctx);vm.runInContext(source,ctx);
+  const rated=rows.find(r=>Number.isFinite(r.latitude)&&Number.isFinite(r.longitude)&&Number.isFinite(tokyo?r.tabelog_rating:file==='mexico-city.html'?r.google_rating:r.infatuation_rating));
+  ctx.rated=rated;
+  const expectedLabel=(tokyo?rated.tabelog_rating:file==='mexico-city.html'?rated.google_rating:rated.infatuation_rating).toFixed(tokyo?2:1);
+  assert.equal(vm.runInContext('collection([rated]).features[0].properties.rating_label',ctx),expectedLabel);
+  ctx.unrated={...rated,tabelog_rating:null,infatuation_rating:null,google_rating:null};assert.equal(vm.runInContext('mapRatingLabel(unrated)',ctx),'—');
+  if(tokyo){
+    for(const r of rows){const query=new URL(r.google_search_url).searchParams.get('query');assert.ok(query.includes(r.name));assert.doesNotMatch(query,/^-?\d+\.\d+,\s*-?\d+\.\d+$/);assert.equal(r.google_url,undefined)}
+    ctx.staleLink={...rated,google_url:'https://www.google.com/maps/search/?api=1&query=35.66,139.75'};
+    assert.ok(vm.runInContext('popupHTML(staleLink)',ctx).includes(rated.google_search_url.replaceAll('&','&amp;')));assert.ok(!vm.runInContext('popupHTML(staleLink)',ctx).includes('query=35.66,139.75'));
+  }
   const count=()=>Number(nodes.get('count').textContent.split(' ')[0].replaceAll(',',''));
   const displayed=()=>[...nodes.get('body').innerHTML.matchAll(/<tr role="row" id="row-([^"]+)"/g)].map(m=>m[1]);
   const input=(id,value)=>{nodes.get(id).value=value;nodes.get(id).listeners.input()};
@@ -64,6 +75,10 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   await vm.runInContext('selectRestaurant(pick)',ctx);
   assert.equal(cameraMoves,0,'Tapping an individual pin must preserve the map view');assert.equal(selectedData.features[0].properties.id,pick);assert.match(status.textContent,/^51–100/);
   await vm.runInContext('selectRestaurant(pick,true)',ctx);assert.equal(cameraMoves,1,'Selecting from the list should focus its location');assert.equal(nodes.get('app').dataset.view,'map');
+  const popupBefore=vm.runInContext('popup',ctx),cameraBeforeDismiss=cameraMoves;
+  documentListeners.pointerdown({target:{closest:()=>({})}});assert.equal(vm.runInContext('popup',ctx),popupBefore,'Interaction inside the popup must keep it open');
+  documentListeners.pointerdown({target:{closest:()=>null}});assert.equal(vm.runInContext('popup',ctx),null,'An outside click must dismiss the popup');assert.equal(cameraMoves,cameraBeforeDismiss,'Dismissing must preserve the map view');assert.equal(vm.runInContext('selectedId',ctx),pick);
+  await vm.runInContext('selectRestaurant(pick)',ctx);assert.ok(vm.runInContext('popup',ctx),'A later pin click must open a new popup');
   const cameraBeforeFilter=cameraMoves;input('max-reviews','0');assert.equal(cameraMoves,cameraBeforeFilter,'Filtering must preserve the map view');
   vm.runInContext("setView('list')",ctx);const updatesBeforeList=sourceUpdates;input('max-reviews','');assert.equal(sourceUpdates,updatesBeforeList,'List filtering should avoid map source work');vm.runInContext("setView('map')",ctx);assert.ok(sourceUpdates>updatesBeforeList);assert.equal(cameraMoves,cameraBeforeFilter);
   console.log(file+': data preserved; filters, pagination, sheet and map camera behavior passed');
