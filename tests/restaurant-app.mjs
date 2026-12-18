@@ -43,15 +43,18 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
     input('min','4.01');assert.equal(count(),rows.filter(r=>r.tabelog_rating>4).length);assert.equal(count(),243);reset();
     for(const price of ['$','$$','$$$','$$$$']){input('price',price);assert.equal(count(),rows.filter(r=>r.price===price).length)}reset();
     input('q','Shimbashi Hoshino');assert.equal(count(),1);assert.match(nodes.get('body').innerHTML,/4\.66/);assert.match(nodes.get('body').innerHTML,/JPY 60,000 - JPY 79,999/);assert.match(nodes.get('body').innerHTML,/Tabelog reviews/);assert.doesNotMatch(nodes.get('body').innerHTML,/Infatuation \/10|Google \/5/);reset();
-    assert.match(html,/class="view-switch" hidden/);assert.ok(rows.every(r=>r.latitude===null&&r.longitude===null));
-    console.log(file+': cutoff, source labels, meal budgets, tiers, score and review bounds, pagination and filter sheet passed');continue;
+    assert.doesNotMatch(html,/class="view-switch" hidden/);
+    assert.ok(rows.some(r=>Number.isFinite(r.latitude)&&Number.isFinite(r.longitude)));
+    assert.ok(rows.filter(r=>r.latitude!==null).every(r=>r.location_source==='Tabelog venue coordinates'&&r.location_source_url===r.tabelog_url));
+    console.log(file+': cutoff, source labels, budgets, tiers, score and review filters passed');
   }
   let cameraMoves=0,sourceUpdates=0,selectedData;
   ctx.fakeMap={resize(){},easeTo(){cameraMoves++},fitBounds(){cameraMoves++},getSource:id=>({setData(value){if(id==='restaurants')sourceUpdates++;else selectedData=value}})};
   ctx.fakeLib={Popup:class{remove(){}setLngLat(){return this}setHTML(){return this}addTo(){return this}},LngLatBounds:class{extend(){return this}}};
   vm.runInContext("map=fakeMap;maplibre=fakeLib;mapReady=true;mapSignature=null;el('app').dataset.view='map';updateMap()",ctx);
   assert.equal(sourceUpdates,1);input('sort','name');assert.equal(sourceUpdates,1,'Sorting must not rebuild the map source');assert.equal(cameraMoves,0);
-  const pick=vm.runInContext('visibleRows[65].id',ctx);ctx.pick=pick;
+  const pick=vm.runInContext('visibleRows.find((r,i)=>i>=50&&located(r)).id',ctx);ctx.pick=pick;
+  if(tokyo){assert.match(vm.runInContext('popupHTML(visibleRows.find(r=>r.id===pick))',ctx),/Tabelog/);assert.doesNotMatch(vm.runInContext('popupHTML(visibleRows.find(r=>r.id===pick))',ctx),/Infatuation|undefined/)}
   await vm.runInContext('selectRestaurant(pick)',ctx);
   assert.equal(cameraMoves,0,'Tapping an individual pin must preserve the map view');assert.equal(selectedData.features[0].properties.id,pick);assert.match(status.textContent,/^51–100/);
   await vm.runInContext('selectRestaurant(pick,true)',ctx);assert.equal(cameraMoves,1,'Selecting from the list should focus its location');assert.equal(nodes.get('app').dataset.view,'map');
