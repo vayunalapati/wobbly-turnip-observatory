@@ -7,3 +7,5 @@ button{transition:background-color .15s,color .15s}tr{transition:background-colo
 
 .coverage-note{font-size:12px;line-height:1.6;max-width:700px;color:#6c613e;background:#f1eedf;padding:12px 14px;border-radius:10px;margin:14px 0 0}#app[data-source=tabelog] th:nth-child(5),#app[data-source=tabelog] td:nth-child(5){display:none}a.restaurant-select{text-decoration:none}
 @media(min-width:701px) and (max-width:1000px){.city-nav{display:none}.city-picker{display:block;max-width:210px}}
+
+.coverage-complete{background:#e9f0e5;color:#315d3e}

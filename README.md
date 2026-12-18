@@ -1,6 +1,6 @@
 # Wobbly Turnip Observatory
 
-Interactive restaurant directories for San Francisco, New York City, and Mexico City, with price tiers, Google ratings and review counts, and a filterable map. SF/NYC also include numeric Infatuation scores where published. Tokyo adds a partial Tabelog index with overall scores, review counts and local price tiers. Mexico City includes a November 4–9 trip itinerary with a day-by-day route map.
+Interactive restaurant directories for San Francisco, New York City, and Mexico City, with price tiers, Google ratings and review counts, and a filterable map. SF/NYC also include numeric Infatuation scores where published. Tokyo adds a Tabelog index with overall scores, review counts and local price tiers. Mexico City includes a November 4–9 trip itinerary with a day-by-day route map.
 
 [San Francisco](https://vayunalapati.github.io/wobbly-turnip-observatory/) · [New York City](https://vayunalapati.github.io/wobbly-turnip-observatory/nyc.html) · [Tokyo](https://vayunalapati.github.io/wobbly-turnip-observatory/tokyo.html) · [Mexico City restaurants](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city.html) · [Mexico City itinerary & map](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city/)
 
@@ -33,7 +33,9 @@ Mexico City restaurant coverage: all 266 reviews across 11 Infatuation directory
 
 ## Tokyo · Tabelog
 
-Tokyo uses Tabelog overall scores out of 5, with a hard inclusion floor of 3.70. The December 17, 2026 initial pass covers 600 unique listings from descending-score ranking pages 1–30; 243 are above 4.00. The lowest collected score is 3.79. **Coverage is partial:** direct access returned HTTP 429, and indexed page 31 was unavailable. Collection has not reached every restaurant at 3.70+. Indexed source pages can reflect different crawl dates.
+Tokyo uses Tabelog overall scores out of 5, with a hard inclusion floor of 3.70. The December 18, 2026 collection covers **1,725 unique qualifying listings**, including **242 above 4.00**. All **31 official Tokyo areas** were paginated through the cutoff, across **106 ranking pages**. Each area was followed until a page contained a score below 3.70; only qualifying entries were retained. This avoids the 60-page cap on the citywide ranking. Branches are deduplicated by canonical Tabelog restaurant ID; each record retains its score, review count, budgets, source page and retrieval timestamp. Ratings are a collection-window snapshot.
+
+Map pins use branch-specific Tabelog venue coordinates. The downloadable JSON records the location source and check date, plus mapped/total counts. Missing, undisclosed or invalid coordinates stay unmapped and flagged; the list still includes those restaurants.
 
 Tokyo uses local $–$$$$ tiers based on the lower bound of the per-person JPY budget: $ below ¥2,000, $$ ¥2,000–4,999, $$$ ¥5,000–9,999, $$$$ ¥10,000+. Dinner is preferred, with lunch as fallback; both original budgets remain in the details and downloadable JSON. These are derived local tiers, not USD amounts or Infatuation-assigned prices. The score, review-count, name and price filters apply to Tabelog data. The “Above 4.00” filter uses a strict greater-than cutoff.
 

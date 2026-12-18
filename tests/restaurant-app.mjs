@@ -6,6 +6,7 @@ const source=fs.readFileSync(new URL('../restaurant-app.js',import.meta.url),'ut
 for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json'],['nyc.html','infatuation-nyc-google-restaurants.json'],['mexico-city.html','infatuation-mexico-city-google-restaurants.json'],['tokyo.html','tokyo-tabelog-restaurants.json']]){
   const tokyo=file==='tokyo.html';
   const html=fs.readFileSync(new URL('../'+file,import.meta.url),'utf8');
+  const payload=JSON.parse(fs.readFileSync(new URL('../'+datafile,import.meta.url),'utf8'));
   const rows=JSON.parse(html.match(/<script id="data" type="application\/json">(.*?)<\/script>/s)[1]);
   assert.deepEqual(rows,JSON.parse(fs.readFileSync(new URL('../'+datafile,import.meta.url),'utf8')).restaurants);
   const nodes=new Map();
@@ -38,13 +39,18 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   nodes.get('open-filters').listeners.click();assert.equal(nodes.get('filters').open,true);nodes.get('close-filters').listeners.click();assert.equal(nodes.get('filters').open,false);
   if(nodes.has('borough')){const area=file==='nyc.html'?'Brooklyn':'Roma';input('borough',area);assert.equal(count(),scope.filter(r=>r.borough===area).length);reset()}
   if(tokyo){
-    assert.equal(rows.length,600);assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
+    assert.ok(rows.length>=1700);assert.equal(payload.coverage.complete,true);assert.equal(payload.coverage.areas_completed,31);assert.equal(new Set(payload.coverage.areas.map(a=>a.area)).size,31);assert.ok(payload.coverage.areas.every(a=>a.complete&&a.lowest_score<3.7));assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
     assert.ok(rows.every(r=>r.tabelog_rating>=3.7&&r.tabelog_rating<=5&&r.infatuation_rating===null&&r.google_rating===null));
-    input('min','4.01');assert.equal(count(),rows.filter(r=>r.tabelog_rating>4).length);assert.equal(count(),243);reset();
+    input('min','4.01');assert.equal(count(),rows.filter(r=>r.tabelog_rating>4).length);assert.equal(count(),payload.coverage.above_four);reset();
     for(const price of ['$','$$','$$$','$$$$']){input('price',price);assert.equal(count(),rows.filter(r=>r.price===price).length)}reset();
-    input('q','Shimbashi Hoshino');assert.equal(count(),1);assert.match(nodes.get('body').innerHTML,/4\.66/);assert.match(nodes.get('body').innerHTML,/JPY 60,000 - JPY 79,999/);assert.match(nodes.get('body').innerHTML,/Tabelog reviews/);assert.doesNotMatch(nodes.get('body').innerHTML,/Infatuation \/10|Google \/5/);reset();
+    input('q','Shimbashi Hoshino');assert.equal(count(),1);assert.ok(nodes.get('body').innerHTML.includes(rows.find(r=>r.name==='Shimbashi Hoshino').tabelog_rating.toFixed(2)));assert.match(nodes.get('body').innerHTML,/JPY 60,000 - JPY 79,999/);assert.match(nodes.get('body').innerHTML,/Tabelog reviews/);assert.doesNotMatch(nodes.get('body').innerHTML,/Infatuation \/10|Google \/5/);reset();
     assert.doesNotMatch(html,/class="view-switch" hidden/);
     assert.ok(rows.some(r=>Number.isFinite(r.latitude)&&Number.isFinite(r.longitude)));
+    assert.equal(payload.map_coverage.located,rows.filter(r=>r.latitude!==null).length);assert.equal(payload.map_coverage.checked,rows.length);
+    assert.equal(vm.runInContext('collection(data).features.length',ctx),payload.map_coverage.located);
+    assert.ok(vm.runInContext('collection(data).features.every(f=>f.properties.approximate===false)',ctx));
+    ctx.unmapped=rows.find(r=>r.latitude===null);if(ctx.unmapped){assert.match(vm.runInContext('rowHTML(unmapped)',ctx),/Map location unavailable/);assert.doesNotMatch(vm.runInContext('rowHTML(unmapped)',ctx),/data-restaurant=/)}
+    assert.ok(rows.filter(r=>r.latitude!==null).every(r=>r.latitude>=20&&r.latitude<=37&&r.longitude>=138&&r.longitude<=154));
     assert.ok(rows.filter(r=>r.latitude!==null).every(r=>r.location_source==='Tabelog venue coordinates'&&r.location_source_url===r.tabelog_url));
     console.log(file+': cutoff, source labels, budgets, tiers, score and review filters passed');
   }
@@ -53,7 +59,7 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   ctx.fakeLib={Popup:class{remove(){}setLngLat(){return this}setHTML(){return this}addTo(){return this}},LngLatBounds:class{extend(){return this}}};
   vm.runInContext("map=fakeMap;maplibre=fakeLib;mapReady=true;mapSignature=null;el('app').dataset.view='map';updateMap()",ctx);
   assert.equal(sourceUpdates,1);input('sort','name');assert.equal(sourceUpdates,1,'Sorting must not rebuild the map source');assert.equal(cameraMoves,0);
-  const pick=vm.runInContext('visibleRows.find((r,i)=>i>=50&&located(r)).id',ctx);ctx.pick=pick;
+  const pick=vm.runInContext('visibleRows.find((r,i)=>i>=50&&i<100&&located(r)).id',ctx);ctx.pick=pick;
   if(tokyo){assert.match(vm.runInContext('popupHTML(visibleRows.find(r=>r.id===pick))',ctx),/Tabelog/);assert.doesNotMatch(vm.runInContext('popupHTML(visibleRows.find(r=>r.id===pick))',ctx),/Infatuation|undefined/)}
   await vm.runInContext('selectRestaurant(pick)',ctx);
   assert.equal(cameraMoves,0,'Tapping an individual pin must preserve the map view');assert.equal(selectedData.features[0].properties.id,pick);assert.match(status.textContent,/^51–100/);
