@@ -1,0 +1,217 @@
+{
+  "checked_at": "2026-12-19T02:16:12.141281+00:00",
+  "restaurants": {
+    "13246316": {
+      "location": {
+        "latitude": 35.6470929,
+        "longitude": 139.7235943,
+        "address": "Japan, 〒106-0047 Tokyo, Minato City, Minamiazabu, 4 Chome−13−4 ユニテ麻布",
+        "source": "Google matched listing",
+        "source_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AC%E3%82%A4%E3%82%B9+Japan%2C+%E3%80%92106-0047+Tokyo%2C+Minato+City%2C+Minamiazabu%2C+4+Chome%E2%88%9213%E2%88%924+%E3%83%A6%E3%83%8B%E3%83%86%E9%BA%BB%E5%B8%83&query_place_id=ChIJZR9fGQCLGGARJNhCW0xFprs",
+        "evidence": "Exact Japanese venue name; supplier publishes the same address and links to this Tabelog ID.",
+        "evidence_urls": [
+          "https://takasakadori.co.jp/shoplist/"
+        ],
+        "checked_at": "2026-12-19T02:12:02.912421+00:00",
+        "google_place_id": "ChIJZR9fGQCLGGARJNhCW0xFprs",
+        "search_name": "トレイス",
+        "approximate": false
+      }
+    },
+    "13016506": {
+      "location": {
+        "latitude": 35.6705657,
+        "longitude": 139.7606356,
+        "address": "7 Chome-3-16 Ginza, Chuo City, Tokyo 104-0061, Japan",
+        "source": "Google matched listing",
+        "source_url": "https://www.google.com/maps/search/?api=1&query=Kawamura+7+Chome-3-16+Ginza%2C+Chuo+City%2C+Tokyo+104-0061%2C+Japan&query_place_id=ChIJq6qbL--LGGAR2eBLWFrpsCA",
+        "evidence": "Steak restaurant at Ginza 7-3-16; distinguished from the separate Bifteck Kawamura chain.",
+        "evidence_urls": [
+          "https://eatery.jp/restaurants/17381515-かわむら",
+          "https://sake-manga.hatenablog.com/entry/2025/10/05/010511"
+        ],
+        "checked_at": "2026-12-19T02:12:04.974907+00:00",
+        "google_place_id": "ChIJq6qbL--LGGAR2eBLWFrpsCA",
+        "search_name": "かわむら",
+        "approximate": false
+      }
+    },
+    "13030881": {
+      "location": {
+        "latitude": 35.6686262,
+        "longitude": 139.7669039,
+        "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 5 Chome−14−15 ゼットンビル 1F",
+        "source": "Google matched listing",
+        "source_url": "https://www.google.com/maps/search/?api=1&query=Iyuki+Japan%2C+%E3%80%92104-0061+Tokyo%2C+Chuo+City%2C+Ginza%2C+5+Chome%E2%88%9214%E2%88%9215+%E3%82%BC%E3%83%83%E3%83%88%E3%83%B3%E3%83%93%E3%83%AB+1F&query_place_id=ChIJ98rwROeLGGARA_25lH-p9Sc",
+        "evidence": "Exact venue name and Higashi-Ginza address agree across Google, dining directory and public business listing.",
+        "evidence_urls": [
+          "https://retty.me/area/PRE13/ARE2/SUB201/100000865245/",
+          "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=9010702014263"
+        ],
+        "checked_at": "2026-12-19T02:12:05.983025+00:00",
+        "google_place_id": "ChIJ98rwROeLGGARA_25lH-p9Sc",
+        "search_name": "井雪 いゆき",
+        "approximate": false
+      }
+    },
+    "13002772": {
+      "location": {
+        "latitude": 35.676696,
+        "longitude": 139.736064,
+        "address": "Japan, 〒107-0052 Tokyo, Minato City, Akasaka, 3 Chome−21−6 楽ビル",
+        "source": "Google matched listing",
+        "source_url": "https://www.google.com/maps/search/?api=1&query=Morikawa+Japan%2C+%E3%80%92107-0052+Tokyo%2C+Minato+City%2C+Akasaka%2C+3+Chome%E2%88%9221%E2%88%926+%E6%A5%BD%E3%83%93%E3%83%AB&query_place_id=ChIJ5dqM3H6MGGAR_a-EGk9bO0w",
+        "evidence": "Exact restaurant name, cuisine and Akasaka 3-21-6 address match the dining directory.",
+        "evidence_urls": [
+          "https://hitosara.com/0032003634/map.html"
+        ],
+        "checked_at": "2026-12-19T02:12:08.122310+00:00",
+        "google_place_id": "ChIJ5dqM3H6MGGAR_a-EGk9bO0w",
+        "search_name": "もりかわ",
+        "approximate": false
+      }
+    },
+    "13183228": {
+      "location": {
+        "latitude": 35.651502799999996,
+        "longitude": 139.7224095,
+        "address": "5 Chome-15-22 Minamiazabu, Minato City, Tokyo 106-0047, Japan",
+        "source": "Google matched listing",
+        "source_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9B%E3%83%BC%E3%82%B9+5+Chome-15-22+Minamiazabu%2C+Minato+City%2C+Tokyo+106-0047%2C+Japan&query_place_id=ChIJ2_UPTQCLGGARdn2zONL-XyA",
+        "evidence": "Exact distinctive venue name, Hiroo area and public business address agree across Google and the dining listing.",
+        "evidence_urls": [
+          "https://hamoni.jp/shop/8JqvGTxDlcddKgPxR8DY"
+        ],
+        "checked_at": "2026-12-19T02:12:09.311822+00:00",
+        "google_place_id": "ChIJ2_UPTQCLGGARdn2zONL-XyA",
+        "search_name": "ROAST HORSE ローストホース",
+        "approximate": false
+      }
+    },
+    "13118721": {
+      "location": {
+        "latitude": 35.6734576,
+        "longitude": 139.7352555,
+        "address": "5 Chome-1-30 Akasaka, Minato City, Tokyo 107-0052, Japan",
+        "source": "Google matched listing",
+        "source_url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86%E3%80%90%E3%81%95%E8%A1%8C%E3%80%91+5+Chome-1-30+Akasaka%2C+Minato+City%2C+Tokyo+107-0052%2C+Japan&query_place_id=ChIJ6z9fnYCLGGARnlOY7WJ7OTU",
+        "evidence": "Exact Japanese restaurant name and Akasaka area; excludes the differently named Moto Akasaka Sako listing.",
+        "evidence_urls": [
+          "https://selection.tabelog.com/tokyo/A1308/A130801/13118721/"
+        ],
+        "checked_at": "2026-12-19T02:12:10.568093+00:00",
+        "google_place_id": "ChIJ6z9fnYCLGGARnlOY7WJ7OTU",
+        "search_name": "さ行 さこう",
+        "approximate": false
+      }
+    },
+    "13178685": {
+      "location": {
+        "latitude": 35.6652872,
+        "longitude": 139.7733809,
+        "address": "6 Chome-6-6 Tsukiji, Chuo City, Tokyo 104-0045, Japan",
+        "source": "Google matched listing",
+        "source_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E5%AF%9B+6+Chome-6-6+Tsukiji%2C+Chuo+City%2C+Tokyo+104-0045%2C+Japan&query_place_id=ChIJP4yjD2KJGGARL0QOqZCu2GM",
+        "evidence": "Exact Japanese restaurant name and Tsukiji 6-6-6 address agree with the published chef interview and dining directory.",
+        "evidence_urls": [
+          "https://afflu.jp/magazine/gourmet_baton/201909-2/",
+          "https://www.ekiten.jp/shop_21757726/"
+        ],
+        "checked_at": "2026-12-19T02:16:12.141281+00:00",
+        "google_place_id": "ChIJP4yjD2KJGGARL0QOqZCu2GM",
+        "search_name": "六寛 ろっかん",
+        "approximate": false
+      }
+    },
+    "13259485": {
+      "location": {
+        "latitude": 35.659981,
+        "longitude": 139.70784,
+        "address": "東京都渋谷区渋谷2-6-11 花門ビル1F",
+        "source": "Public address geocode (approximate)",
+        "source_url": "https://job.inshokuten.com/kanto/work/detail/45968",
+        "evidence": "Venue employer listing publishes the same address as Hitosara. Pin is an address-level estimate, not a verified restaurant entrance.",
+        "evidence_urls": [
+          "https://job.inshokuten.com/kanto/work/detail/45968",
+          "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%B8%8B%E8%B0%B72-6-11"
+        ],
+        "checked_at": "2026-12-19T02:14:59.532238+00:00",
+        "search_name": "末冨",
+        "approximate": true
+      }
+    },
+    "13275080": {
+      "location": {
+        "latitude": 35.657127,
+        "longitude": 139.681946,
+        "address": "東京都目黒区駒場2-11-10 ハイライズ駒場1F",
+        "source": "Public address geocode (approximate)",
+        "source_url": "https://data.bodik.jp/dataset/dbbf7d8e-519d-4ce2-b789-f122b7003644/resource/4072c603-2b4f-40ba-9946-90f9ca0c3d9b/download/all_new_7.pdf",
+        "evidence": "Public food-business license lists this venue and address, with a 2022–2028 license period. Pin is an address-level estimate, not a verified restaurant entrance.",
+        "evidence_urls": [
+          "https://data.bodik.jp/dataset/dbbf7d8e-519d-4ce2-b789-f122b7003644/resource/4072c603-2b4f-40ba-9946-90f9ca0c3d9b/download/all_new_7.pdf",
+          "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%9B%AE%E9%BB%92%E5%8C%BA%E9%A7%92%E5%A0%B42-11-10"
+        ],
+        "checked_at": "2026-12-19T02:14:59.600613+00:00",
+        "search_name": "りた",
+        "approximate": true
+      }
+    },
+    "13006970": {
+      "price": {
+        "source_text": "- JPY 999",
+        "basis": "review average",
+        "source_url": "https://tabelog.com/en/tokyo/A1306/A130602/13006970/",
+        "checked_at": "2026-12-19T02:16:12.141281+00:00",
+        "note": "Tabelog’s restaurant information lists this average spending range from reviews; meal-specific budgets are not published."
+      }
+    },
+    "13008704": {
+      "price": {
+        "source_text": "- JPY 999",
+        "basis": "review average",
+        "source_url": "https://tabelog.com/en/tokyo/A1311/A131102/13008704/",
+        "checked_at": "2026-12-19T02:16:12.141281+00:00",
+        "note": "Tabelog’s restaurant information lists this average spending range from reviews; meal-specific budgets are not published."
+      }
+    },
+    "13219503": {
+      "price": {
+        "source_text": "JPY 60,000 - JPY 79,999",
+        "basis": "review average",
+        "source_url": "https://tabelog.com/en/tokyo/A1307/A130703/13219503/",
+        "checked_at": "2026-12-19T02:16:12.141281+00:00",
+        "note": "Tabelog’s restaurant information lists this average spending range from reviews; meal-specific budgets are not published."
+      }
+    },
+    "13240670": {
+      "price": {
+        "source_text": "- JPY 999",
+        "basis": "review average",
+        "source_url": "https://tabelog.com/en/tokyo/A1311/A131106/13240670/",
+        "checked_at": "2026-12-19T02:16:12.141281+00:00",
+        "note": "Tabelog’s restaurant information lists this average spending range from reviews; meal-specific budgets are not published."
+      }
+    },
+    "13327310": {
+      "price": {
+        "source_text": "JPY 60,000 - JPY 79,999",
+        "basis": "reported spend",
+        "source_url": "https://tabelog.com/tokyo/A1301/A130103/13327310/dtlrvwlst/",
+        "checked_at": "2026-12-19T02:16:12.141281+00:00",
+        "note": "One October 2026 visit at the relocated restaurant reports this per-person spend, including drinks. This is a reported visit, not a fixed menu price."
+      }
+    },
+    "13122052": {
+      "price_review": {
+        "status": "conflicting sources",
+        "source_urls": [
+          "https://hitosara.com/0031168392/",
+          "https://hitosara.com/0031168392/map.html"
+        ],
+        "checked_at": "2026-12-19T02:16:12.141281+00:00",
+        "note": "External pages publish different dinner budget bands. No price tier assigned until a consistent current budget is available."
+      }
+    }
+  }
+}

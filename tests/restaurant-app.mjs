@@ -37,6 +37,7 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
     ctx.staleLink={...rated,google_url:'https://www.google.com/maps/search/?api=1&query=35.66,139.75'};
     assert.ok(vm.runInContext('popupHTML(staleLink)',ctx).includes(rated.google_search_url.replaceAll('&','&amp;')));assert.ok(!vm.runInContext('popupHTML(staleLink)',ctx).includes('query=35.66,139.75'));
   }
+  for(const r of rows){const url=new URL(r.google_url||r.google_search_url);assert.equal(url.protocol,'https:');assert.equal(url.hostname,'www.google.com');assert.ok(url.searchParams.get('query'));assert.doesNotMatch(url.searchParams.get('query'),/^-?\d+\.\d+,\s*-?\d+\.\d+$/)}
   const count=()=>Number(nodes.get('count').textContent.split(' ')[0].replaceAll(',',''));
   const displayed=()=>[...nodes.get('body').innerHTML.matchAll(/<tr role="row" id="row-([^"]+)"/g)].map(m=>m[1]);
   const input=(id,value)=>{nodes.get(id).value=value;nodes.get(id).listeners.input()};
@@ -53,16 +54,22 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
     assert.ok(rows.length>=1700);assert.equal(payload.coverage.complete,true);assert.equal(payload.coverage.areas_completed,31);assert.equal(new Set(payload.coverage.areas.map(a=>a.area)).size,31);assert.ok(payload.coverage.areas.every(a=>a.complete&&a.lowest_score<3.7));assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
     assert.ok(rows.every(r=>r.tabelog_rating>=3.7&&r.tabelog_rating<=5&&r.infatuation_rating===null&&r.google_rating===null));
     input('min','4.01');assert.equal(count(),rows.filter(r=>r.tabelog_rating>4).length);assert.equal(count(),payload.coverage.above_four);reset();
-    for(const price of ['$','$$','$$$','$$$$']){input('price',price);assert.equal(count(),rows.filter(r=>r.price===price).length)}reset();
+    assert.match(html,/Max price/);
+    for(const price of ['$','$$','$$$','$$$$']){input('price',price);assert.equal(count(),rows.filter(r=>r.price!==null&&r.price.length<=price.length).length)}reset();
     input('q','Shimbashi Hoshino');assert.equal(count(),1);assert.ok(nodes.get('body').innerHTML.includes(rows.find(r=>r.name==='Shimbashi Hoshino').tabelog_rating.toFixed(2)));assert.match(nodes.get('body').innerHTML,/JPY 60,000 - JPY 79,999/);assert.match(nodes.get('body').innerHTML,/Tabelog reviews/);assert.doesNotMatch(nodes.get('body').innerHTML,/Infatuation \/10|Google \/5/);reset();
     assert.doesNotMatch(html,/class="view-switch" hidden/);
     assert.ok(rows.some(r=>Number.isFinite(r.latitude)&&Number.isFinite(r.longitude)));
     assert.equal(payload.map_coverage.located,rows.filter(r=>r.latitude!==null).length);assert.equal(payload.map_coverage.checked,rows.length);
     assert.equal(vm.runInContext('collection(data).features.length',ctx),payload.map_coverage.located);
-    assert.ok(vm.runInContext('collection(data).features.every(f=>f.properties.approximate===false)',ctx));
+    assert.equal(vm.runInContext('collection(data).features.filter(f=>f.properties.approximate).length',ctx),2);
     ctx.unmapped=rows.find(r=>r.latitude===null);if(ctx.unmapped){assert.match(vm.runInContext('rowHTML(unmapped)',ctx),/Map location unavailable/);assert.doesNotMatch(vm.runInContext('rowHTML(unmapped)',ctx),/data-restaurant=/)}
     assert.ok(rows.filter(r=>r.latitude!==null).every(r=>r.latitude>=20&&r.latitude<=37&&r.longitude>=138&&r.longitude<=154));
-    assert.ok(rows.filter(r=>r.latitude!==null).every(r=>r.location_source==='Tabelog venue coordinates'&&r.location_source_url===r.tabelog_url));
+    assert.equal(rows.filter(r=>r.location_source==='Tabelog venue coordinates'&&r.location_source_url===r.tabelog_url).length,1716);
+    assert.equal(rows.filter(r=>r.location_source==='Google matched listing').length,7);assert.equal(rows.filter(r=>r.location_source==='Public address geocode (approximate)').length,2);
+    ctx.estimate=rows.find(r=>r.location_status==='address estimate');assert.match(vm.runInContext('popupHTML(estimate)',ctx),/Approximate address.*profile unverified/);
+    assert.equal(rows.filter(r=>r.price===null).length,1);assert.equal(rows.filter(r=>r.price_fallback).length,5);
+    for(const id of ['13006970','13008704','13240670'])assert.equal(rows.find(r=>r.id===id).price,'$');assert.equal(rows.find(r=>r.id==='13219503').price,'$$$$');
+    input('price','missing');assert.equal(count(),1);assert.match(nodes.get('body').innerHTML,/Bar P.M.9/);reset();
     console.log(file+': cutoff, source labels, budgets, tiers, score and review filters passed');
   }
   let cameraMoves=0,sourceUpdates=0,selectedData;
