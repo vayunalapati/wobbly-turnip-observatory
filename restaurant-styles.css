@@ -9,3 +9,40 @@ button{transition:background-color .15s,color .15s}tr{transition:background-colo
 @media(min-width:701px) and (max-width:1000px){.city-nav{display:none}.city-picker{display:block;max-width:210px}}
 
 .coverage-complete{background:#e9f0e5;color:#315d3e}
+
+.search-row{display:flex;align-items:stretch;gap:8px}
+.search-row .search-box{flex:1;min-width:0}
+#near{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;color:var(--green);font-size:14px;font-weight:650;border-radius:13px}
+#near[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+#near-status:not(:empty){margin:6px 2px 0;color:#755423;font-size:12px}
+.type-control{grid-column:1/-1}
+.result-line{align-items:center}
+#radius{min-height:38px;padding:6px 24px 6px 10px;color:var(--green);font-size:13px;font-weight:600}
+#app[data-nearby=true] .control-bar{margin-bottom:4px}
+#app :is(.map-card,#restaurant-list){scroll-margin-top:var(--controls-height,155px)}
+#active-type{margin-right:auto;color:var(--green);font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#active-type:empty{display:none}
+#count,#radius{flex-shrink:0}
+#app[data-view=map] #list-range{display:none}
+#search-here{margin-left:auto;color:var(--green);font-weight:650}
+.map-key .dot.origin{background:#2376e6}
+.distance{display:inline-block;font-size:12px;font-weight:650;color:#1a619f;white-space:nowrap;margin-right:7px}
+.popup-type{margin-bottom:4px;color:var(--green);font-size:12px}
+@media(max-width:700px){
+  #near{padding-inline:11px;gap:5px;font-size:13px}
+  #near svg{width:17px}
+  .search-box input{padding-left:34px;padding-right:6px}
+  .search-box svg{left:10px}
+  .distance+.mobile-meta{display:inline;white-space:normal}
+  td:first-child:has(.distance){padding-bottom:10px}
+  #app[data-nearby=true] #map{height:calc(100svh - 222px)}
+  .map-tools{gap:5px;align-items:start}
+  .map-tools button{white-space:nowrap;font-size:11px;padding-inline:9px}
+  #map-status{padding:7px;max-width:36%}
+  #radius{font-size:16px;min-height:40px;padding:6px 8px}
+}
+@media(max-width:360px){
+  #near svg,.control-bar #open-filters svg{display:none}
+  .view-switch button{padding-inline:8px}
+  .map-tools button{padding-inline:6px}
+}

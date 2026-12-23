@@ -6,6 +6,14 @@ Interactive restaurant directories for San Francisco, New York City, and Mexico 
 
 On phones, a full-width search, compact score cards, and a native filter sheet keep browsing compact. List/map switching and the city picker stay easy to reach. Lists show 50 entries per page. Addresses, source matching evidence, and review links are available under Details & links. Select a restaurant name to focus it on the map; tapping an individual pin preserves the map view. Nearby locations form clusters that expand when tapped. Individual dots show the view’s primary rating (Tabelog, Infatuation, or Google); clusters show place counts. Click or tap outside a popup to close it. Tokyo Google Maps links search by restaurant name and public address.
 
+## Nearby restaurants and shop types
+
+Choose your city, then tap **Near me** to sort by straight-line distance. The default search covers one mile in San Francisco and New York or two kilometers in Mexico City and Tokyo. Use the radius menu to widen the search or select **Any distance**. The blue dot marks the search center. Pan the map and tap **Search here** to use the map center without device location. Tap the active location button again to clear it. Filters apply to both views.
+
+The browser requests a single position only after a tap. The site calculates distances in memory and does not save coordinates or include them in links. Map tiles are requested for the visible area. Distances are approximate and do not account for streets or transit.
+
+**Type or cuisine** groups specialties such as Bakery and Ramen. Counts reflect the other active filters. Each record has one or more `shop_types` derived from Tabelog or Infatuation categories, review descriptions, venue names and previously matched Google Maps categories where available. Some entries have only broad cuisine or venue labels. The original cuisine field remains available in the download.
+
 ## Data
 
 - SF: 2,367 unique review entries across 95 pages of [The Infatuation SF directory](https://www.theinfatuation.com/san-francisco/reviews), refreshed December 2, 2026, with a new Google search for every entry. 2,281 entries have a matched Google rating and review count; 86 remain unresolved.

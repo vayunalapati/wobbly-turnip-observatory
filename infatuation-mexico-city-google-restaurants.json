@@ -42,7 +42,10 @@
       "google_checked_at": "2026-10-18T22:16:21.095728+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address; review coordinates differ, so the map uses the Google listing location",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/churreria-el-moro"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/churreria-el-moro",
+      "shop_types": [
+        "Dessert"
+      ]
     },
     {
       "id": "5sd8OjSkjz6olKFSdBj2eB",
@@ -70,7 +73,10 @@
       "google_checked_at": "2026-10-18T22:14:58.547635+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "1IFyEh6KzYcOuDfihjeQB3",
@@ -98,7 +104,11 @@
       "google_checked_at": "2026-10-18T22:14:46.029465+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "4Ecn6kZ0BTjk4gLn42eKhy",
@@ -126,7 +136,11 @@
       "google_checked_at": "2026-10-18T22:15:03.573999+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "3kX6chO7Mjpu9IkLsoDV5N",
@@ -154,7 +168,10 @@
       "google_checked_at": "2026-10-18T22:14:42.914417+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "XjZ5JNVQEn0xra9rDx3P0W",
@@ -182,7 +199,10 @@
       "google_checked_at": "2026-10-18T22:14:49.681985+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "4t33EuzQ0EqISvDwCMp5Kz",
@@ -210,7 +230,10 @@
       "google_checked_at": "2026-10-18T22:14:58.696168+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "6PmIddh1tPDqY2KEMLVoOU",
@@ -238,7 +261,11 @@
       "google_checked_at": "2026-10-18T22:15:03.711344+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "5znYQPwpELY0qvg6LM2r73",
@@ -266,7 +293,10 @@
       "google_checked_at": "2026-10-18T22:15:07.781674+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Dessert"
+      ]
     },
     {
       "id": "3gxb0P2LEDNnJal7j5rQGR",
@@ -294,7 +324,10 @@
       "google_checked_at": "2026-10-18T22:14:42.759765+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos"
+      ]
     },
     {
       "id": "72AF3Dhk5hywDmGn8dx5wd",
@@ -322,7 +355,11 @@
       "google_checked_at": "2026-10-18T22:14:57.082432+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "2FoUdCZFyKS88Nu8Eyb8Tg",
@@ -350,7 +387,11 @@
       "google_checked_at": "2026-10-18T22:14:49.804722+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Mexican"
+      ]
     },
     {
       "id": "5W2j7lAWVfwhOculk5bUdi",
@@ -378,7 +419,11 @@
       "google_checked_at": "2026-10-18T22:15:35.770771+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Mexican"
+      ]
     },
     {
       "id": "1jpbMVtmN6v4dtIjwpqPOU",
@@ -406,7 +451,10 @@
       "google_checked_at": "2026-10-18T22:15:01.783135+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "1tOwtSIc4Ee07kRjnWy82C",
@@ -434,7 +482,10 @@
       "google_checked_at": "2026-10-18T22:14:57.556598+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "5znYQPwpELY3Zvg6LM2r73",
@@ -462,7 +513,11 @@
       "google_checked_at": "2026-10-18T22:16:20.120347+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address; review coordinates differ, so the map uses the Google listing location",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/taqueria-el-califa"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/taqueria-el-califa",
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "6kfCm68BZHRSDIJJYLO1tW",
@@ -490,7 +545,10 @@
       "google_checked_at": "2026-10-18T22:14:49.793722+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "BLqkMxKyvxJ3Z43mop7RXg",
@@ -518,7 +576,10 @@
       "google_checked_at": "2026-10-18T22:14:49.347399+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "7jkeAX3MvZqQXEzOn09lVK",
@@ -546,7 +607,10 @@
       "google_checked_at": "2026-10-18T22:14:53.895816+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "96k7AV1O4wY699vRQwj3Wz",
@@ -574,7 +638,11 @@
       "google_checked_at": "2026-10-18T22:14:55.690792+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery",
+        "Café"
+      ]
     },
     {
       "id": "2Ne7FjJVxHFqQiS5kzOSxC",
@@ -602,7 +670,10 @@
       "google_checked_at": "2026-10-18T22:14:58.077454+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "6u1Pe6Hf5Y5oSPPzz7otQG",
@@ -630,7 +701,11 @@
       "google_checked_at": "2026-10-18T22:14:46.333061+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "1UkJFB1fGLvnHM1en98xwA",
@@ -658,7 +733,11 @@
       "google_checked_at": "2026-10-18T22:15:03.202654+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café",
+        "Mexican"
+      ]
     },
     {
       "id": "5DTtUoj8Puary4gALQMP6A",
@@ -686,7 +765,11 @@
       "google_checked_at": "2026-10-18T22:14:49.801575+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "International"
+      ]
     },
     {
       "id": "7vwgLWktL5RU6MWTIbS31l",
@@ -714,7 +797,11 @@
       "google_checked_at": "2026-10-18T22:14:42.093688+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "qyzlNO82a1Bb04VLZKjkgP",
@@ -742,7 +829,11 @@
       "google_checked_at": "2026-10-18T22:14:49.270057+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mediterranean",
+        "Mexican"
+      ]
     },
     {
       "id": "3JXwy3XktmAAE88nUBeDN1",
@@ -770,7 +861,11 @@
       "google_checked_at": "2026-10-18T22:14:51.818141+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "5blreGdNE3blw34nzVWypX",
@@ -798,7 +893,11 @@
       "google_checked_at": "2026-10-18T22:14:46.521127+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Seafood"
+      ]
     },
     {
       "id": "qVwkx0nQ4YX6NagMPzNjLy",
@@ -826,7 +925,10 @@
       "google_checked_at": "2026-10-18T22:14:49.296154+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood"
+      ]
     },
     {
       "id": "6W0fJgSSGxLX9oGO7hbxQ8",
@@ -854,7 +956,10 @@
       "google_checked_at": "2026-10-18T22:14:41.951014+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos"
+      ]
     },
     {
       "id": "3BSigJZ50bElC3gf53nbg",
@@ -882,7 +987,10 @@
       "google_checked_at": "2026-10-18T22:14:43.132738+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Spanish"
+      ]
     },
     {
       "id": "7LOyYVCX95FsjuKcv1Kl3U",
@@ -910,7 +1018,10 @@
       "google_checked_at": "2026-10-18T22:14:47.740281+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "b16njVOP45qzG4LNB9RoYp",
@@ -938,7 +1049,11 @@
       "google_checked_at": "2026-10-18T22:15:04.006735+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "5dhQLhkNSSow836eAjHxAm",
@@ -966,7 +1081,11 @@
       "google_checked_at": "2026-10-18T22:14:42.940963+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican",
+        "Spanish"
+      ]
     },
     {
       "id": "4PytkoVwXva0EQvwYqz2C8",
@@ -994,7 +1113,11 @@
       "google_checked_at": "2026-10-18T22:14:46.115209+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "6zlir8gsKcHpU3gmDzxNul",
@@ -1022,7 +1145,10 @@
       "google_checked_at": "2026-10-18T22:14:43.725707+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "2H4jVw2KaxmdMcLndv4rQF",
@@ -1050,7 +1176,10 @@
       "google_checked_at": "2026-10-18T22:16:16.546026+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos"
+      ]
     },
     {
       "id": "3GO3e2DzmAmqu3m6IuUFq1",
@@ -1078,7 +1207,10 @@
       "google_checked_at": "2026-10-18T22:14:50.197586+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Japanese"
+      ]
     },
     {
       "id": "5znYQPwpELr2mag6LM2r73",
@@ -1106,7 +1238,10 @@
       "google_checked_at": "2026-10-18T22:14:56.712618+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "2wZ0OcnObibb1vo2TtSmf2",
@@ -1134,7 +1269,11 @@
       "google_checked_at": "2026-10-18T22:14:53.366763+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Steakhouse",
+        "French"
+      ]
     },
     {
       "id": "4w6q4ctuadvzq2hDqLyz4O",
@@ -1162,7 +1301,10 @@
       "google_checked_at": "2026-10-18T22:14:41.578438+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos"
+      ]
     },
     {
       "id": "r91Mkn7Q486MlPvOmKJx0d",
@@ -1190,7 +1332,11 @@
       "google_checked_at": "2026-10-18T22:16:19.420468+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "WG1B2bjkEPrZ0aX9x5ZOo7",
@@ -1218,7 +1364,11 @@
       "google_checked_at": "2026-10-18T22:15:03.583744+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "6ijpL82YJqGHBClgeFNZou",
@@ -1246,7 +1396,10 @@
       "google_checked_at": "2026-10-18T22:14:48.947576+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "5y4s6NgtZ7Lez9Wxku0n7T",
@@ -1274,7 +1427,10 @@
       "google_checked_at": "2026-10-18T22:14:54.875426+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "3jLA1MlXn4SWJzPd8Lt1yJ",
@@ -1302,7 +1458,10 @@
       "google_checked_at": "2026-10-18T22:14:48.534693+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "2nZlPoH2UtttkoZq77RuDl",
@@ -1330,7 +1489,11 @@
       "google_checked_at": "2026-10-18T22:15:01.351119+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood",
+        "Mexican"
+      ]
     },
     {
       "id": "QVyOm1g3EVM154oL9k5Zl8",
@@ -1358,7 +1521,11 @@
       "google_checked_at": "2026-10-18T22:16:18.083867+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address; review coordinates differ, so the map uses the Google listing location",
-      "google_match_source": "https://rosetta.com.mx/contacto"
+      "google_match_source": "https://rosetta.com.mx/contacto",
+      "shop_types": [
+        "Mexican",
+        "Italian"
+      ]
     },
     {
       "id": "MLWG9K0bEXZ62agyXeQnmV",
@@ -1386,7 +1553,10 @@
       "google_checked_at": "2026-10-18T22:16:20.313672+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address; review coordinates differ, so the map uses the Google listing location",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/la-docena"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/la-docena",
+      "shop_types": [
+        "Seafood"
+      ]
     },
     {
       "id": "5SD9Kaj6SppiZX8DtHgZGe",
@@ -1414,7 +1584,11 @@
       "google_checked_at": "2026-10-18T22:14:50.200483+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Breakfast & brunch",
+        "Mexican"
+      ]
     },
     {
       "id": "qyzlNO82a1gzp1EVLZKjkg",
@@ -1442,7 +1616,10 @@
       "google_checked_at": "2026-10-18T22:15:05.910612+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Burgers"
+      ]
     },
     {
       "id": "24fztXkcIUQWSj95Ydwdcu",
@@ -1470,7 +1647,11 @@
       "google_checked_at": "2026-10-18T22:14:59.399885+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood",
+        "Mexican"
+      ]
     },
     {
       "id": "5yBw1ufaUfyaZpy018diAM",
@@ -1498,7 +1679,11 @@
       "google_checked_at": "2026-10-18T22:14:55.813244+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "1OryY0NqySsJXhByzD7yje",
@@ -1526,7 +1711,10 @@
       "google_checked_at": "2026-10-18T22:16:17.610035+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "5KmTRlG4QB4iTzXQXUIT9v",
@@ -1554,7 +1742,11 @@
       "google_checked_at": "2026-10-18T22:15:02.441764+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Dessert",
+        "Bakery"
+      ]
     },
     {
       "id": "0nlrKpNgayBxg42yq6X8We",
@@ -1582,7 +1774,10 @@
       "google_checked_at": "2026-10-18T22:14:56.023537+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "American"
+      ]
     },
     {
       "id": "qVwkx0nQ4Ydb3bagMPzNjL",
@@ -1610,7 +1805,12 @@
       "google_checked_at": "2026-10-18T22:15:05.223119+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Pizza",
+        "Pasta",
+        "Mexican"
+      ]
     },
     {
       "id": "NoNnsX9WvqqrdqMCe4Iqc",
@@ -1638,7 +1838,10 @@
       "google_checked_at": "2026-10-18T22:15:00.844341+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "MLWG9K0bEXY22vgyXeQnmV",
@@ -1666,7 +1869,10 @@
       "google_checked_at": "2026-10-18T22:15:06.857408+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "2mwtwx6f28uxSLNHMitAED",
@@ -1694,7 +1900,10 @@
       "google_checked_at": "2026-10-18T22:14:43.042748+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "69AGzReVaQMrBqaxWNnj0O",
@@ -1722,7 +1931,10 @@
       "google_checked_at": "2026-10-18T22:15:04.006824+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Thai"
+      ]
     },
     {
       "id": "b16njVOP45njGELNB9RoYp",
@@ -1750,7 +1962,10 @@
       "google_checked_at": "2026-10-18T22:15:06.626386+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "3zqzDyWAMUntpsjSRlwmhN",
@@ -1778,7 +1993,10 @@
       "google_checked_at": "2026-10-18T22:14:54.402739+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "1MeGA4OeCaPvnufWFHt5fu",
@@ -1806,7 +2024,10 @@
       "google_checked_at": "2026-10-18T22:14:42.516957+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "1Sg0VYNiu0Iy0wRrJWMs2u",
@@ -1834,7 +2055,10 @@
       "google_checked_at": "2026-10-18T22:14:38.159868+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Italian"
+      ]
     },
     {
       "id": "4tpsjIYa4OD9M06H6jORRP",
@@ -1862,7 +2086,10 @@
       "google_checked_at": "2026-10-18T22:14:59.399712+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "French"
+      ]
     },
     {
       "id": "73pICPRfZFtufSoQsE4qkH",
@@ -1890,7 +2117,10 @@
       "google_checked_at": "2026-10-18T22:14:50.635017+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Lebanese"
+      ]
     },
     {
       "id": "A9OPVJmQw2Hx9mLUEX0Uc",
@@ -1918,7 +2148,11 @@
       "google_checked_at": "2026-10-18T22:14:47.848775+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood",
+        "Mexican"
+      ]
     },
     {
       "id": "6rTzgMWY2ioiQowLfq7RS4",
@@ -1946,7 +2180,10 @@
       "google_checked_at": "2026-10-18T22:14:59.796580+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "6WwU7eoV3aY1W5l7zNFe9w",
@@ -1974,7 +2211,11 @@
       "google_checked_at": "2026-10-18T22:14:46.246601+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "9QkmBd2KaqBZq4We8Oj6Yn",
@@ -2002,7 +2243,10 @@
       "google_checked_at": "2026-10-18T22:14:56.667880+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "5O5Dm85oe5ovos73hZsNpj",
@@ -2030,7 +2274,10 @@
       "google_checked_at": "2026-10-18T22:14:52.997553+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood"
+      ]
     },
     {
       "id": "1G3fYZyiWj2uCMjoxZt9Hd",
@@ -2058,7 +2305,11 @@
       "google_checked_at": "2026-10-18T22:15:00.842864+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "3gzHWMjKZXotCix4FQIsnv",
@@ -2086,7 +2337,10 @@
       "google_checked_at": "2026-10-18T22:16:17.523344+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address",
-      "google_match_source": "https://www.waze.com/live-map/directions/neveria-roxy-tamaulipas-av.-tamaulipas-161-cuauhtemoc?to=place.w.170918082.1709311893.2243940"
+      "google_match_source": "https://www.waze.com/live-map/directions/neveria-roxy-tamaulipas-av.-tamaulipas-161-cuauhtemoc?to=place.w.170918082.1709311893.2243940",
+      "shop_types": [
+        "Ice cream"
+      ]
     },
     {
       "id": "5kToNelUGBRduo4CFe0n33",
@@ -2114,7 +2368,11 @@
       "google_checked_at": "2026-10-18T22:14:44.999227+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Spanish"
+      ]
     },
     {
       "id": "y6ZkJANdv2nqKvqbjepWYR",
@@ -2142,7 +2400,10 @@
       "google_checked_at": "2026-10-18T22:14:49.314005+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "r91Mkn7Q48yZrEOmKJx0d8",
@@ -2170,7 +2431,10 @@
       "google_checked_at": "2026-10-18T22:15:06.373017+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "3bP7nY9jJpeRX9JDoUTpxu",
@@ -2198,7 +2462,11 @@
       "google_checked_at": "2026-10-18T22:14:45.178096+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "2AFcYgH09LBfFhdXGf8rXz",
@@ -2226,7 +2494,11 @@
       "google_checked_at": "2026-10-18T22:15:03.573827+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Chinese",
+        "Mexican"
+      ]
     },
     {
       "id": "5HSwQ5vHA0aWeIJmW0Y5gN",
@@ -2254,7 +2526,10 @@
       "google_checked_at": "2026-10-18T22:14:47.246387+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "French"
+      ]
     },
     {
       "id": "7mvHgKNbErQDu3ic8FxyG1",
@@ -2282,7 +2557,10 @@
       "google_checked_at": "2026-10-18T22:16:18.558529+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "5XskkWuYtFvV5MiYGvkkh1",
@@ -2310,7 +2588,11 @@
       "google_checked_at": "2026-10-18T22:14:43.961947+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery",
+        "Café"
+      ]
     },
     {
       "id": "6R9XzTijqIT3TF02vdd2Bu",
@@ -2338,7 +2620,11 @@
       "google_checked_at": "2026-10-18T22:14:50.625917+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "BBQ",
+        "Korean"
+      ]
     },
     {
       "id": "4EWbt7Nykufk0fuJ5rlxcE",
@@ -2366,7 +2652,10 @@
       "google_checked_at": "2026-10-18T22:14:53.068615+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Steakhouse"
+      ]
     },
     {
       "id": "5j3GOiQQCu2L1BlgOek3jL",
@@ -2394,7 +2683,10 @@
       "google_checked_at": "2026-10-18T22:16:19.185763+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/quesadillas-maria-isabel"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/quesadillas-maria-isabel",
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "6xWRON8VEJrM2EZzQYkj0M",
@@ -2422,7 +2714,11 @@
       "google_checked_at": "2026-10-18T22:15:06.795155+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "fH74yIab5b4k0Sx5ea5j6",
@@ -2450,7 +2746,11 @@
       "google_checked_at": "2026-10-18T22:15:02.877926+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Jewish",
+        "Mexican"
+      ]
     },
     {
       "id": "ZleFsIygeu8cxM8RlBWkP",
@@ -2478,7 +2778,11 @@
       "google_checked_at": "2026-10-18T22:14:51.824679+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "6D7VoueJkbhAN5IgqWSZv4",
@@ -2506,7 +2810,10 @@
       "google_checked_at": "2026-10-18T22:15:35.375382+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood"
+      ]
     },
     {
       "id": "2ClwI9IaNxtxeUSdC86n1Q",
@@ -2534,7 +2841,10 @@
       "google_checked_at": "2026-10-18T22:15:00.402572+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "5JuyUJ7CiYfmsTUv35RCvA",
@@ -2562,7 +2872,10 @@
       "google_checked_at": "2026-10-18T22:14:59.804065+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "7jOqXbhlk6PSKbcI3rHjvL",
@@ -2590,7 +2903,11 @@
       "google_checked_at": "2026-10-18T22:14:45.296783+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "eBGxyQLqEBnQ7PEdR3M1Kn",
@@ -2618,7 +2935,10 @@
       "google_checked_at": "2026-10-18T22:15:04.494821+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "3a9ExiBjDWIXTAVHJ7MgT9",
@@ -2646,7 +2966,11 @@
       "google_checked_at": "2026-10-18T22:16:18.158622+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/handshake-bar"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/handshake-bar",
+      "shop_types": [
+        "Bar",
+        "Cocktail bar"
+      ]
     },
     {
       "id": "4Y2GdY8FPndhIVwQOtcEt5",
@@ -2674,7 +2998,10 @@
       "google_checked_at": "2026-10-18T22:16:17.167008+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "rQOkpZl74plXD24LdYj8B3",
@@ -2702,7 +3029,10 @@
       "google_checked_at": "2026-10-18T22:15:05.674158+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Spanish"
+      ]
     },
     {
       "id": "NKZMAeroaMY71aLXdV7Qny",
@@ -2730,7 +3060,10 @@
       "google_checked_at": "2026-10-18T22:16:20.792567+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/pozoleria-teoixtla"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/pozoleria-teoixtla",
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "5o8dG0wl2vWTzWEgSx7apF",
@@ -2758,7 +3091,10 @@
       "google_checked_at": "2026-10-18T22:14:48.562428+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Lebanese"
+      ]
     },
     {
       "id": "5Tn3VKWRBDt8hQ2uWAEzH8",
@@ -2786,7 +3122,11 @@
       "google_checked_at": "2026-10-18T22:14:59.955889+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Cocktail bar"
+      ]
     },
     {
       "id": "3gxb0P2LED2jwqal7j5rQG",
@@ -2814,7 +3154,11 @@
       "google_checked_at": "2026-10-18T22:14:54.603238+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Pasta",
+        "Italian"
+      ]
     },
     {
       "id": "1Owgq09eIkPvOIVDjVFcPD",
@@ -2842,7 +3186,11 @@
       "google_checked_at": "2026-10-18T22:14:54.875693+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Mediterranean"
+      ]
     },
     {
       "id": "7zCOzFo7Sb0BnUMuUlFqSC",
@@ -2870,7 +3218,10 @@
       "google_checked_at": "2026-10-18T22:14:48.879707+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Spanish"
+      ]
     },
     {
       "id": "1RMyQKWjNC0yJsLitsfeaN",
@@ -2898,7 +3249,11 @@
       "google_checked_at": "2026-10-18T22:16:16.831753+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery",
+        "Café"
+      ]
     },
     {
       "id": "7BamGf1szJqEPerr2j9QRr",
@@ -2926,7 +3281,10 @@
       "google_checked_at": "2026-10-18T22:14:59.542636+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "nLbVpXcwgN3Z7Cike6cJg",
@@ -2954,7 +3312,11 @@
       "google_checked_at": "2026-10-18T22:14:57.582014+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Deli",
+        "Breakfast & brunch"
+      ]
     },
     {
       "id": "7c0GqehLCd1Ad5GOKVVzgq",
@@ -2982,7 +3344,10 @@
       "google_checked_at": "2026-10-18T22:14:53.560312+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Indian"
+      ]
     },
     {
       "id": "3tq9ozONmI5kNgd10cOctu",
@@ -3010,7 +3375,10 @@
       "google_checked_at": "2026-10-18T22:14:58.582666+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "4jVQDg5CUShKR0MFfxkL6J",
@@ -3038,7 +3406,10 @@
       "google_checked_at": "2026-10-18T22:14:48.901892+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "28EAc9GXHUbhO0VDGj1pKZ",
@@ -3066,7 +3437,10 @@
       "google_checked_at": "2026-10-18T22:14:43.338388+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood"
+      ]
     },
     {
       "id": "1jXshcLCLiMZhOgZ0oyURc",
@@ -3094,7 +3468,10 @@
       "google_checked_at": "2026-10-18T22:14:54.022783+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "20jxekVzaJhz3Ot1TZrM14",
@@ -3122,7 +3499,11 @@
       "google_checked_at": "2026-10-18T22:14:55.826265+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café",
+        "American"
+      ]
     },
     {
       "id": "KgbYg5kjGs5LIvd0N19gS",
@@ -3150,7 +3531,10 @@
       "google_checked_at": "2026-10-18T22:15:02.309820+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "GBe7AwyPv9XD7OE6kWrzqp",
@@ -3178,7 +3562,10 @@
       "google_checked_at": "2026-10-18T22:15:05.102093+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Israeli"
+      ]
     },
     {
       "id": "5qYHzbmrYi6E88cewnVn6o",
@@ -3206,7 +3593,10 @@
       "google_checked_at": "2026-10-18T22:14:50.500578+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Same restaurant name and coordinates within 200m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "International"
+      ]
     },
     {
       "id": "1MPItHmKFozYozWUpF1bDp",
@@ -3234,7 +3624,11 @@
       "google_checked_at": "2026-10-18T22:14:57.696588+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Dessert",
+        "Ice cream"
+      ]
     },
     {
       "id": "8Y2WrBAnvgYdx49Okxp0PG",
@@ -3262,7 +3656,10 @@
       "google_checked_at": "2026-10-18T22:15:07.899906+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos"
+      ]
     },
     {
       "id": "6IIN3o2RbAyELKMHRZUu4Q",
@@ -3290,7 +3687,11 @@
       "google_checked_at": "2026-10-18T22:14:44.846982+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "5vh15bvgD5OKBKx8ew6B7j",
@@ -3318,7 +3719,11 @@
       "google_checked_at": "2026-10-18T22:14:53.406257+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Lebanese",
+        "Middle Eastern"
+      ]
     },
     {
       "id": "1nAdrkESAkc8922bnGjUPY",
@@ -3346,7 +3751,10 @@
       "google_checked_at": "2026-10-18T22:15:02.781101+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "UOeNhRwf60lWXrlsOLCTS",
@@ -3374,7 +3782,10 @@
       "google_checked_at": "2026-10-18T22:15:01.259040+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "PKk8XYadfqHqpF1BR0AOw",
@@ -3402,7 +3813,11 @@
       "google_checked_at": "2026-10-18T22:15:00.442133+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Cocktail bar"
+      ]
     },
     {
       "id": "1fwJvIXvgENU4kSIFnkvM8",
@@ -3430,7 +3845,10 @@
       "google_checked_at": "2026-10-18T22:14:57.256589+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "7KPcBIHVqXwYQsf9aLpKTx",
@@ -3458,7 +3876,11 @@
       "google_checked_at": "2026-10-18T22:15:05.064846+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican",
+        "Mediterranean"
+      ]
     },
     {
       "id": "Pp1RKgdV4eYVN4zQ9XA57j",
@@ -3486,7 +3908,10 @@
       "google_checked_at": "2026-10-18T22:15:06.141942+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "7ml461jrqE5hGtR5Tlrx0J",
@@ -3514,7 +3939,11 @@
       "google_checked_at": "2026-10-18T22:15:04.778816+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood",
+        "Bar"
+      ]
     },
     {
       "id": "LonqY3Db46P2bjvw8RMmkQ",
@@ -3542,7 +3971,11 @@
       "google_checked_at": "2026-10-18T22:15:04.661769+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood",
+        "Mexican"
+      ]
     },
     {
       "id": "7i2CetjcYIxiJ08TmDR4Zd",
@@ -3570,7 +4003,11 @@
       "google_checked_at": "2026-10-18T22:14:45.686445+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "6QWm7VufZZPSF4PrzQm6Co",
@@ -3598,7 +4035,11 @@
       "google_checked_at": "2026-10-18T22:16:17.509649+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address; review coordinates differ, so the map uses the Google listing location",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/proscenio-cafe"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/proscenio-cafe",
+      "shop_types": [
+        "Café",
+        "Mexican"
+      ]
     },
     {
       "id": "2uf3B7lU1hz7OG1FkNwCGa",
@@ -3626,7 +4067,10 @@
       "google_checked_at": "2026-10-18T22:14:47.006233+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "7lIwwt0mNmQ1yP83O6TC0S",
@@ -3654,7 +4098,10 @@
       "google_checked_at": "2026-10-18T22:15:05.492453+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "1koA8EAgg71vA22hVXMAzZ",
@@ -3682,7 +4129,10 @@
       "google_checked_at": "2026-10-18T22:15:02.120965+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "MLWG9K0bEXY2VvgyXeQnmV",
@@ -3710,7 +4160,11 @@
       "google_checked_at": "2026-10-18T22:14:44.716888+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican",
+        "Indian"
+      ]
     },
     {
       "id": "6192AC9UKxp6WIkL5pSbQo",
@@ -3738,7 +4192,10 @@
       "google_checked_at": "2026-10-18T22:14:58.079580+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "6xWRON8VEJYAe4ZzQYkj0M",
@@ -3766,7 +4223,10 @@
       "google_checked_at": "2026-10-18T22:15:07.316662+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "3S3eMFx3nkp1t8Q6VbVHRL",
@@ -3794,7 +4254,11 @@
       "google_checked_at": "2026-10-18T22:14:48.898153+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "French",
+        "Mediterranean"
+      ]
     },
     {
       "id": "2UOHSFNGKm83BRfYFlE4Uf",
@@ -3822,7 +4286,10 @@
       "google_checked_at": "2026-10-18T22:14:58.978736+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "5cnZcHRN5qO3TXNvOsyIV5",
@@ -3850,7 +4317,12 @@
       "google_checked_at": "2026-10-18T22:14:51.032392+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar",
+        "Café"
+      ]
     },
     {
       "id": "oZMe9WLgaj0DojEnlJyDRN",
@@ -3878,7 +4350,11 @@
       "google_checked_at": "2026-10-18T22:15:05.887504+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Same restaurant name and coordinates within 200m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Pizza",
+        "Italian"
+      ]
     },
     {
       "id": "XjZ5JNVQEnWMrv9rDx3P0W",
@@ -3906,7 +4382,10 @@
       "google_checked_at": "2026-10-18T22:15:07.541467+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "8Y2WrBAnvgLRXa9Okxp0PG",
@@ -3934,7 +4413,10 @@
       "google_checked_at": "2026-10-18T22:14:54.370607+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "French"
+      ]
     },
     {
       "id": "0oADlYPxERLmWra3Jwzbjr",
@@ -3962,7 +4444,12 @@
       "google_checked_at": "2026-10-18T22:15:04.418200+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Mexican",
+        "Vegetarian"
+      ]
     },
     {
       "id": "6DOU0riXm0CQxwKmIECjnL",
@@ -3990,7 +4477,11 @@
       "google_checked_at": "2026-10-18T22:14:45.204022+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "56rfL7shiR6F70bKVzt5CZ",
@@ -4018,7 +4509,10 @@
       "google_checked_at": "2026-10-18T22:14:51.821220+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "2d9hRJLTgxriKM4FbcobC1",
@@ -4046,7 +4540,10 @@
       "google_checked_at": "2026-10-18T22:14:57.497320+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "5qmlwlYzociXQp2Ds6FtVg",
@@ -4074,7 +4571,10 @@
       "google_checked_at": "2026-10-18T22:15:03.193931+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Italian"
+      ]
     },
     {
       "id": "2scM9upQ0bh6MHZ4Cioh2",
@@ -4102,7 +4602,10 @@
       "google_checked_at": "2026-10-18T22:14:59.016214+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "7shiUqu3CfUidhsdxxKFfo",
@@ -4130,7 +4633,10 @@
       "google_checked_at": "2026-10-18T22:14:53.146866+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Spanish"
+      ]
     },
     {
       "id": "7qNhE0Jp3lUTWsZmOqT6E6",
@@ -4158,7 +4664,11 @@
       "google_checked_at": "2026-10-18T22:15:00.842746+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Cocktail bar"
+      ]
     },
     {
       "id": "2krSbFaOruhJpWJRvEypsO",
@@ -4186,7 +4696,11 @@
       "google_checked_at": "2026-10-18T22:15:02.813895+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mediterranean",
+        "Fusion"
+      ]
     },
     {
       "id": "4BhDGiNVyZ7PZij5oi2Z4t",
@@ -4214,7 +4728,11 @@
       "google_checked_at": "2026-10-18T22:14:40.082620+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "jbvk2NHCpMqwqSvcNPOuN",
@@ -4242,7 +4760,10 @@
       "google_checked_at": "2026-10-18T22:14:39.755055+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "6PX7ijfeR0vL8czP3hePcU",
@@ -4270,7 +4791,10 @@
       "google_checked_at": "2026-10-18T22:14:59.165155+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "3maJor4vroJ6YzXBvM6ZfT",
@@ -4298,7 +4822,10 @@
       "google_checked_at": "2026-10-18T22:14:48.091680+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Thai"
+      ]
     },
     {
       "id": "CMyOg2l8kAKuyR3UZEAlU",
@@ -4326,7 +4853,11 @@
       "google_checked_at": "2026-10-18T22:15:01.693259+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café",
+        "Mexican"
+      ]
     },
     {
       "id": "4433g05UfCfMrqij0vnV53",
@@ -4354,7 +4885,10 @@
       "google_checked_at": "2026-10-18T22:14:46.831381+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Vegetarian"
+      ]
     },
     {
       "id": "6zRjLbtmk8XRWetlI5joen",
@@ -4382,7 +4916,10 @@
       "google_checked_at": "2026-10-18T22:14:42.130945+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Italian"
+      ]
     },
     {
       "id": "6mP6DY92iDSDBvGwtW5KEl",
@@ -4410,7 +4947,10 @@
       "google_checked_at": "2026-10-18T22:14:52.227025+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "5YZTarajSNVBvoPKPAiAi7",
@@ -4438,7 +4978,11 @@
       "google_checked_at": "2026-10-18T22:14:46.947623+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Ramen",
+        "Japanese"
+      ]
     },
     {
       "id": "2TVM0V8c23dueJp3hyPh9J",
@@ -4466,7 +5010,11 @@
       "google_checked_at": "2026-10-18T22:14:48.392238+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood",
+        "Mexican"
+      ]
     },
     {
       "id": "1MSYTafS78dHtdpjThkyTj",
@@ -4494,7 +5042,12 @@
       "google_checked_at": "2026-10-18T22:15:05.492722+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café",
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "7mDXZOLDlsvfvK28WDo37O",
@@ -4522,7 +5075,10 @@
       "google_checked_at": "2026-10-18T22:14:57.883814+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "e5OhOF4FArhYG42rtUvnc",
@@ -4550,7 +5106,10 @@
       "google_checked_at": "2026-10-18T22:15:00.365608+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "770Ajg4VBkGeozZ6MztOTn",
@@ -4578,7 +5137,11 @@
       "google_checked_at": "2026-10-18T22:15:37.039477+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mediterranean",
+        "Mexican"
+      ]
     },
     {
       "id": "5Lj8iLhniqvn2mK0tE5WUM",
@@ -4606,7 +5169,10 @@
       "google_checked_at": "2026-10-18T22:14:54.402631+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "3tum3y6v0dFLRSrkbwyzHG",
@@ -4634,7 +5200,10 @@
       "google_checked_at": "2026-10-18T22:15:01.938735+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "6q1tQkjYHc8hT4wkPd4PPP",
@@ -4662,7 +5231,10 @@
       "google_checked_at": "2026-10-18T22:14:56.285255+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "3wFNwEppdLK41HxWam2nWG",
@@ -4690,7 +5262,10 @@
       "google_checked_at": "2026-10-18T22:14:56.225602+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "3WBEP25jmd756ZELPkVat3",
@@ -4718,7 +5293,10 @@
       "google_checked_at": "2026-10-18T22:14:52.997316+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Italian"
+      ]
     },
     {
       "id": "b2LNXoKRE7z7j41JYzAl9x",
@@ -4746,7 +5324,11 @@
       "google_checked_at": "2026-10-18T22:15:06.350239+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Ice cream",
+        "Dessert"
+      ]
     },
     {
       "id": "4If3FSzo8ECDuIbjRK6Vrf",
@@ -4774,7 +5356,11 @@
       "google_checked_at": "2026-10-18T22:14:43.811306+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Dessert",
+        "Café"
+      ]
     },
     {
       "id": "3DIBjK3P24kw2xdvbs2933",
@@ -4802,7 +5388,10 @@
       "google_checked_at": "2026-10-18T22:14:56.720173+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Fusion"
+      ]
     },
     {
       "id": "2iPXcFy3WindCAmri1Afkf",
@@ -4830,7 +5419,10 @@
       "google_checked_at": "2026-10-18T22:14:56.266386+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Italian"
+      ]
     },
     {
       "id": "WG1B2bjkEP7W04X9x5ZOo7",
@@ -4858,7 +5450,11 @@
       "google_checked_at": "2026-10-18T22:15:07.172738+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Cocktail bar"
+      ]
     },
     {
       "id": "21h8gddGiLYkbeKQquexw3",
@@ -4886,7 +5482,10 @@
       "google_checked_at": "2026-10-18T22:15:00.984235+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "7z5QnxqdAjTF1IRn1IpbVR",
@@ -4914,7 +5513,11 @@
       "google_checked_at": "2026-10-18T22:14:45.613353+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "7p2qxHWIZoHld8NbFOKSKx",
@@ -4942,7 +5545,10 @@
       "google_checked_at": "2026-10-18T22:16:18.706303+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address; review coordinates differ, so the map uses the Google listing location",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/abarrotes-delirio"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/abarrotes-delirio",
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "2hCntpKethRiCI6xuZ5ggC",
@@ -4970,7 +5576,10 @@
       "google_checked_at": "2026-10-18T22:14:52.703523+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "French"
+      ]
     },
     {
       "id": "jPnBlOAmazgmPy48okZDWL",
@@ -4998,7 +5607,11 @@
       "google_checked_at": "2026-10-18T22:14:38.776099+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "59ym3XDnEikNOf0nX9e04T",
@@ -5026,7 +5639,11 @@
       "google_checked_at": "2026-10-18T22:14:47.096228+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Italian",
+        "Mediterranean"
+      ]
     },
     {
       "id": "1WgVA38KIay4U1JfNEkrfe",
@@ -5054,7 +5671,10 @@
       "google_checked_at": "2026-10-18T22:14:58.492699+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "1mHYTigE7FjDlogGl51lM5",
@@ -5082,7 +5702,10 @@
       "google_checked_at": "2026-10-18T22:15:02.050031+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "3fTQOYdRJsVY8TG5hTV28F",
@@ -5110,7 +5733,10 @@
       "google_checked_at": "2026-10-18T22:14:48.121099+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "3flxQWntMo9ZweoBn0o8ie",
@@ -5138,7 +5764,11 @@
       "google_checked_at": "2026-10-18T22:14:52.058830+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "Pp1RKgdV4eDx9GazQ9XA57",
@@ -5166,7 +5796,10 @@
       "google_checked_at": "2026-10-18T22:15:04.883667+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "French"
+      ]
     },
     {
       "id": "7k9D0NHFOnV5c8T6XRLNjS",
@@ -5194,7 +5827,10 @@
       "google_checked_at": "2026-10-18T22:16:16.737755+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/el-jarocho"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/el-jarocho",
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "5IbAgn5OOhXPdBM4eyCRQB",
@@ -5222,7 +5858,11 @@
       "google_checked_at": "2026-10-18T22:14:38.824848+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "4wGbm1DGmAEEyCC1t1lbEX",
@@ -5250,7 +5890,11 @@
       "google_checked_at": "2026-10-18T22:14:55.306172+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "French",
+        "Mexican"
+      ]
     },
     {
       "id": "42C6Ftsc2lyNxLmVbuJMzd",
@@ -5278,7 +5922,10 @@
       "google_checked_at": "2026-10-18T22:14:47.338517+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mediterranean"
+      ]
     },
     {
       "id": "NKZMAeroaMN3d4LXdV7Qny",
@@ -5306,7 +5953,11 @@
       "google_checked_at": "2026-10-18T22:15:03.245791+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "GytaTENRwk01neo8dykd7",
@@ -5334,7 +5985,10 @@
       "google_checked_at": "2026-10-18T22:14:55.411837+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Pizza"
+      ]
     },
     {
       "id": "1XyHT4dkklTSXNo0Rww0bw",
@@ -5362,7 +6016,10 @@
       "google_checked_at": "2026-10-18T22:14:50.945922+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "6oWkY160mlY3EigwecOc3e",
@@ -5390,7 +6047,10 @@
       "google_checked_at": "2026-10-18T22:14:41.272338+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "MUiqLzRM4sB2MCLWmJBVQ",
@@ -5418,7 +6078,10 @@
       "google_checked_at": "2026-10-18T22:14:52.594917+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Korean"
+      ]
     },
     {
       "id": "45fIEfTIVlClGIYgOntEhC",
@@ -5446,7 +6109,10 @@
       "google_checked_at": "2026-10-18T22:15:02.340014+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "4qfYRdyJaFYEo7Ocf0d023",
@@ -5474,7 +6140,12 @@
       "google_checked_at": "2026-10-18T22:15:03.148260+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar",
+        "Italian"
+      ]
     },
     {
       "id": "5YjkqUAD9QLKo2n3V5PIau",
@@ -5502,7 +6173,10 @@
       "google_checked_at": "2026-10-18T22:14:56.795920+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood"
+      ]
     },
     {
       "id": "3LzasjE5871SIDGBjkJVKl",
@@ -5530,7 +6204,10 @@
       "google_checked_at": "2026-10-18T22:14:41.683495+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos"
+      ]
     },
     {
       "id": "WEPn7G7tymmUN2VfGvauj",
@@ -5558,7 +6235,10 @@
       "google_checked_at": "2026-10-18T22:14:55.535474+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Middle Eastern"
+      ]
     },
     {
       "id": "6xzSjH9GlLU6zKyaLeyivf",
@@ -5586,7 +6266,11 @@
       "google_checked_at": "2026-10-18T22:14:52.193655+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Mexican"
+      ]
     },
     {
       "id": "7sGOS2Gu2wwQDw8fw3ZYhA",
@@ -5614,7 +6298,10 @@
       "google_checked_at": "2026-10-18T22:14:41.147629+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "75QwvZq6G8kNfAaQdE3aIc",
@@ -5642,7 +6329,11 @@
       "google_checked_at": "2026-10-18T22:14:46.553515+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "American",
+        "Mexican"
+      ]
     },
     {
       "id": "3Ezry0A38AEF6NS2daDWeF",
@@ -5670,7 +6361,11 @@
       "google_checked_at": "2026-10-18T22:14:59.853394+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Nightlife"
+      ]
     },
     {
       "id": "2mFuIiJuHjbiVmKBIfDyY5",
@@ -5698,7 +6393,12 @@
       "google_checked_at": "2026-10-18T22:15:36.965776+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar",
+        "Spanish"
+      ]
     },
     {
       "id": "18p28bI1gFqSSSDVpqHQMo",
@@ -5726,7 +6426,10 @@
       "google_checked_at": "2026-10-18T22:14:53.552326+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "5P4dzUFlxRdDfZsNqXKeEf",
@@ -5754,7 +6457,11 @@
       "google_checked_at": "2026-10-18T22:14:44.258567+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Café"
+      ]
     },
     {
       "id": "4qEMjmK9iheZSzr0hVWvN6",
@@ -5782,7 +6489,10 @@
       "google_checked_at": "2026-10-18T22:14:47.452437+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Italian"
+      ]
     },
     {
       "id": "5blreGdNE3GjXEnzVWypXw",
@@ -5810,7 +6520,11 @@
       "google_checked_at": "2026-10-18T22:14:39.448863+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "NKZMAeroaMrLd4LXdV7Qny",
@@ -5838,7 +6552,10 @@
       "google_checked_at": "2026-10-18T22:15:07.943585+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sushi"
+      ]
     },
     {
       "id": "2Vu1sLswg2EbQiSA3eHmh5",
@@ -5866,7 +6583,10 @@
       "google_checked_at": "2026-10-18T22:15:04.622155+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "32JVXGqcQqwLl0iK1pGsZ8",
@@ -5894,7 +6614,11 @@
       "google_checked_at": "2026-10-18T22:14:39.228335+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "6FdXfUZZnUDUAD9RdmwMX4",
@@ -5922,7 +6646,10 @@
       "google_checked_at": "2026-10-18T22:14:43.556585+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "6UZhvbxO8DCe74vGs7WaM2",
@@ -5950,7 +6677,10 @@
       "google_checked_at": "2026-10-18T22:14:41.272116+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "5nRXj6CjJaKHknoaDPiHxC",
@@ -5978,7 +6708,10 @@
       "google_checked_at": "2026-10-18T22:14:42.503754+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Spanish"
+      ]
     },
     {
       "id": "2baDXP0pAzMeRZOlJkrC9H",
@@ -6006,7 +6739,10 @@
       "google_checked_at": "2026-10-18T22:14:41.276878+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "45S92h1RssJvbwCLLMtIRm",
@@ -6034,7 +6770,10 @@
       "google_checked_at": "2026-10-18T22:14:50.642154+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "5vDn2Ad6PycuAYX8CHJc17",
@@ -6062,7 +6801,10 @@
       "google_checked_at": "2026-10-18T22:14:46.703963+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Italian"
+      ]
     },
     {
       "id": "2upUDbDaUPRjNMB6WdLVRD",
@@ -6090,7 +6832,10 @@
       "google_checked_at": "2026-10-18T22:14:55.043332+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Fusion"
+      ]
     },
     {
       "id": "4EVFKbzIjn5oqzuZ5oOTym",
@@ -6118,7 +6863,10 @@
       "google_checked_at": "2026-10-18T22:14:42.507058+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "2glVvLrAevjQLqNNXEhkMf",
@@ -6146,7 +6894,12 @@
       "google_checked_at": "2026-10-18T22:14:51.047078+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar",
+        "Japanese"
+      ]
     },
     {
       "id": "5ooHUu3Z4GqFgQO2eA6VMa",
@@ -6174,7 +6927,10 @@
       "google_checked_at": "2026-10-18T22:14:40.843928+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "7mVdTJJA5QG2QvONnuh3gG",
@@ -6202,7 +6958,11 @@
       "google_checked_at": "2026-10-18T22:16:19.017207+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/delmar-sinaloense"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/delmar-sinaloense",
+      "shop_types": [
+        "Seafood",
+        "Mexican"
+      ]
     },
     {
       "id": "4c4XUO1Go7ShqTQjWpFOsU",
@@ -6230,7 +6990,10 @@
       "google_checked_at": "2026-10-18T22:14:40.366488+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "6Yt8tiUiVNmxL0JCu5moEz",
@@ -6258,7 +7021,10 @@
       "google_checked_at": "2026-10-18T22:15:36.356100+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "4pxPlgPgdXkiPqaqXsEYDD",
@@ -6286,7 +7052,10 @@
       "google_checked_at": "2026-10-18T22:14:51.444025+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "5w6dQrwGunwoticJIIOmj9",
@@ -6314,7 +7083,10 @@
       "google_checked_at": "2026-10-18T22:15:02.756621+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "55rOUN24xHwVABCI1PJWvF",
@@ -6342,7 +7114,10 @@
       "google_checked_at": "2026-10-18T22:15:02.517742+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "1musSaVzRsyV3ZCM8yOcy5",
@@ -6370,7 +7145,10 @@
       "google_checked_at": "2026-10-18T22:15:04.219098+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Diner"
+      ]
     },
     {
       "id": "4BcsOH2vceVKG1sgrCRZkF",
@@ -6398,7 +7176,11 @@
       "google_checked_at": "2026-10-18T22:14:40.209749+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "3kFKUjaFyg1v4qjB6ZhLfC",
@@ -6426,7 +7208,11 @@
       "google_checked_at": "2026-10-18T22:14:53.943839+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican",
+        "Fusion"
+      ]
     },
     {
       "id": "1VpjGlB3XXoJjSnsyiDLEG",
@@ -6454,7 +7240,10 @@
       "google_checked_at": "2026-10-18T22:15:00.266842+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "6tBFSf8Mu4a1L28BE8rtTD",
@@ -6482,7 +7271,10 @@
       "google_checked_at": "2026-10-18T22:14:40.744108+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "4TCnaf4aC3PHe4vf31UFbT",
@@ -6510,7 +7302,10 @@
       "google_checked_at": "2026-10-18T22:14:47.371493+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "British"
+      ]
     },
     {
       "id": "7FsiYDm9PHB0FxBlRbjToX",
@@ -6538,7 +7333,11 @@
       "google_checked_at": "2026-10-18T22:14:51.700640+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "6Knl1gudIaU8MjTFUmBpmQ",
@@ -6566,7 +7365,11 @@
       "google_checked_at": "2026-10-18T22:14:51.323650+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "2b9fRDTBGxq4fj2vSivh8n",
@@ -6594,7 +7397,10 @@
       "google_checked_at": "2026-10-18T22:16:18.605383+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/cafe-papagayo"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/cafe-papagayo",
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "69weWFYWBWcjY8iQWt6Cos",
@@ -6622,7 +7428,11 @@
       "google_checked_at": "2026-10-18T22:14:39.645151+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "mBsRz842mQJBqVufCeLVj",
@@ -6650,7 +7460,11 @@
       "google_checked_at": "2026-10-18T22:14:45.795925+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "4bPk4NBgvPYanzpSkjLQhe",
@@ -6678,7 +7492,10 @@
       "google_checked_at": "2026-10-18T22:14:41.985273+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "International"
+      ]
     },
     {
       "id": "3Is3D42tXl9vRsOx8YSkYF",
@@ -6706,7 +7523,10 @@
       "google_checked_at": "2026-10-18T22:14:38.158667+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Diner"
+      ]
     },
     {
       "id": "1rEoVzf2t6HQFrG4Ja2l3N",
@@ -6734,7 +7554,11 @@
       "google_checked_at": "2026-10-18T22:14:38.776233+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "dupJoJm34ddgzvTBunGmD",
@@ -6762,7 +7586,10 @@
       "google_checked_at": "2026-10-18T22:14:44.143636+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Café"
+      ]
     },
     {
       "id": "5W60ypWZDGzh3Ma9O2KEbT",
@@ -6790,7 +7617,11 @@
       "google_checked_at": "2026-10-18T22:14:38.158890+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Diner"
+      ]
     },
     {
       "id": "GuPROuRYQpsxtN3a4Mf61",
@@ -6818,7 +7649,11 @@
       "google_checked_at": "2026-10-18T22:14:50.995991+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "6rCbYUSytbx0HOEUiazkmL",
@@ -6846,7 +7681,11 @@
       "google_checked_at": "2026-10-18T22:14:52.529225+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Mexican"
+      ]
     },
     {
       "id": "4x65IlR32Fu7uYaoIU5cgs",
@@ -6874,7 +7713,11 @@
       "google_checked_at": "2026-10-18T22:14:44.753437+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "3bJQyFMCrhKD5ExcYh8jp0",
@@ -6902,7 +7745,10 @@
       "google_checked_at": "2026-10-18T22:14:52.619154+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "2JLRfAZ3gEtZjBrnmg46m6",
@@ -6930,7 +7776,11 @@
       "google_checked_at": "2026-10-18T22:14:40.212509+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "5GaJ2qSo4T3SRsaKxTOiFT",
@@ -6958,7 +7808,10 @@
       "google_checked_at": "2026-10-18T22:14:42.388439+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and coordinates within 100m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "International"
+      ]
     },
     {
       "id": "2EVquV1kMgEByHTJrQdjDe",
@@ -6986,7 +7839,10 @@
       "google_checked_at": "2026-10-18T22:14:47.626214+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mediterranean"
+      ]
     },
     {
       "id": "6w2KQmETUEVhoXv9QOedBX",
@@ -7014,7 +7870,11 @@
       "google_checked_at": "2026-10-18T22:14:38.159118+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican",
+        "French"
+      ]
     },
     {
       "id": "1fTcjTzBPFuSiEltGjRpGN",
@@ -7042,7 +7902,11 @@
       "google_checked_at": "2026-10-18T22:14:51.444522+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "xhFghhJLXetELT2rgRavu",
@@ -7070,7 +7934,10 @@
       "google_checked_at": "2026-10-18T22:14:51.366053+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "VklleHH0XHS7vfMXicjzn",
@@ -7098,7 +7965,10 @@
       "google_checked_at": "2026-10-18T22:14:44.352489+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bakery"
+      ]
     },
     {
       "id": "7otCIZ3UhUtzSUeGp4IdKA",
@@ -7126,7 +7996,11 @@
       "google_checked_at": "2026-10-18T22:14:39.678371+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "1b3MMZHHC8yyAYsLaRH9Z0",
@@ -7154,7 +8028,10 @@
       "google_checked_at": "2026-10-18T22:15:34.961001+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Pizza"
+      ]
     },
     {
       "id": "0rkeRbzP4dVoe3vqQxAjZ9",
@@ -7182,7 +8059,11 @@
       "google_checked_at": "2026-10-18T22:16:19.606158+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Same restaurant name and coordinates within 200m",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Seafood",
+        "Mexican"
+      ]
     },
     {
       "id": "1gtr75IxUN8EuIWIc8jpUJ",
@@ -7210,7 +8091,11 @@
       "google_checked_at": "2026-10-18T22:16:16.144220+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     },
     {
       "id": "1013vPnm5admRIyv3qEnhc",
@@ -7238,7 +8123,10 @@
       "google_checked_at": "2026-10-18T22:16:16.324006+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Reviewed name variant and matching branch street address",
-      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/franz-145"
+      "google_match_source": "https://www.theinfatuation.com/mexico-city/reviews/franz-145",
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "6AMCuVF6I9u2NFrN9x66Kk",
@@ -7266,7 +8154,10 @@
       "google_checked_at": "2026-10-18T22:14:43.925903+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "10DoyaSvf920bIZKp89FDE",
@@ -7294,7 +8185,11 @@
       "google_checked_at": "2026-10-18T22:16:17.004102+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sandwiches",
+        "Mexican"
+      ]
     },
     {
       "id": "75UqKcMrqJKpwdyYbRaHls",
@@ -7322,7 +8217,10 @@
       "google_checked_at": "2026-10-18T22:14:40.741536+00:00",
       "google_match_status": "Matched",
       "google_match_evidence": "Name and matching street address",
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar"
+      ]
     },
     {
       "id": "qkMYB0LjEA0Dly4pJNb7W9",
@@ -7350,7 +8248,10 @@
       "google_checked_at": "2026-10-18T22:16:19.606369+00:00",
       "google_match_status": "No confident match",
       "google_match_evidence": null,
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Mexican"
+      ]
     },
     {
       "id": "pDRnAG8N401KyEQq51joXy",
@@ -7378,7 +8279,11 @@
       "google_checked_at": "2026-10-18T22:16:20.288119+00:00",
       "google_match_status": "No confident match",
       "google_match_evidence": null,
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Sushi",
+        "Bar"
+      ]
     },
     {
       "id": "4UwVz2icega6UjwpZIouwn",
@@ -7406,7 +8311,11 @@
       "google_checked_at": "2026-10-18T22:16:19.091307+00:00",
       "google_match_status": "No confident match",
       "google_match_evidence": null,
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Tacos",
+        "Mexican"
+      ]
     },
     {
       "id": "brDngJmXaKGOXza8R301Yz",
@@ -7434,7 +8343,10 @@
       "google_checked_at": "2026-10-18T22:16:18.183073+00:00",
       "google_match_status": "No confident match",
       "google_match_evidence": null,
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Singaporean"
+      ]
     },
     {
       "id": "LZxtWos2VzOtpKtJRcuuR",
@@ -7462,7 +8374,11 @@
       "google_checked_at": "2026-10-18T22:16:16.275104+00:00",
       "google_match_status": "No confident match",
       "google_match_evidence": null,
-      "google_match_source": null
+      "google_match_source": null,
+      "shop_types": [
+        "Bar",
+        "Wine bar"
+      ]
     }
   ]
 }

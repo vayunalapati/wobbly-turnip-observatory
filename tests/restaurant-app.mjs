@@ -15,17 +15,19 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   for(const match of html.matchAll(/<input\b[^>]*\bid="([^"]+)"[^>]*>/g))nodes.get(match[1]).value=match[0].match(/\bvalue="([^"]*)"/)?.[1]??'';
   for(const match of html.matchAll(/<select\b[^>]*\bid="([^"]+)"[^>]*>(.*?)<\/select>/gs)){
     const options=[...match[2].matchAll(/<option\b([^>]*)>(.*?)<\/option>/gs)];
+    if(!options.length)continue;
     const selected=options.find(m=>/\bselected\b/.test(m[1]))??options[0];
     nodes.get(match[1]).value=selected[1].match(/\bvalue="([^"]*)"/)?.[1]??selected[2];
   }
   nodes.get('data').textContent=JSON.stringify(rows);
   nodes.get('app').dataset.source=tokyo?'tabelog':undefined;
+  nodes.get('app').dataset.unit=html.match(/data-unit="([^"]+)"/)[1];
   nodes.get('app').dataset.hasScores=html.match(/data-has-scores="([^"]+)"/)[1];
   nodes.get('app').dataset.center=html.match(/data-center='([^']+)'/)[1];
   const pager=[-1,1].map(n=>Object.assign(node('pager'),{dataset:{page:String(n)}}));
   const views=['list','map'].map(view=>Object.assign(node('view'),{dataset:{view}}));
-  const status=node('status'),pagination=node('pagination'),mapCard=node('map-card');
-  const ctx={console,setTimeout:fn=>{fn();return 0},clearTimeout(){},window:{location:{},matchMedia:()=>({matches:true})},document:{addEventListener(type,fn){documentListeners[type]=fn},getElementById(id){if(!nodes.has(id)&&id.startsWith('row-'))nodes.set(id,node(id));return nodes.get(id)},querySelectorAll:s=>s==='[data-page]'?pager:s==='[data-view]'?views:[],querySelector:s=>s==='.page-status'?status:s==='.pagination'?pagination:s==='.map-card'?mapCard:null}};
+  const status=node('status'),pagination=node('pagination'),mapCard=node('map-card'),table=node('table');
+  const ctx={console,setTimeout:fn=>{fn();return 0},clearTimeout(){},window:{location:{},matchMedia:()=>({matches:true})},document:{addEventListener(type,fn){documentListeners[type]=fn},getElementById(id){if(!nodes.has(id)&&id.startsWith('row-'))nodes.set(id,node(id));return nodes.get(id)},querySelectorAll:s=>s==='[data-page]'?pager:s==='[data-view]'?views:[],querySelector:s=>s==='.table'?table:s==='.page-status'?status:s==='.pagination'?pagination:s==='.map-card'?mapCard:null}};
   vm.createContext(ctx);vm.runInContext(source,ctx);
   const rated=rows.find(r=>Number.isFinite(r.latitude)&&Number.isFinite(r.longitude)&&Number.isFinite(tokyo?r.tabelog_rating:file==='mexico-city.html'?r.google_rating:r.infatuation_rating));
   ctx.rated=rated;
@@ -72,8 +74,21 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
     input('price','missing');assert.equal(count(),1);assert.match(nodes.get('body').innerHTML,/Bar P.M.9/);reset();
     console.log(file+': cutoff, source labels, budgets, tiers, score and review filters passed');
   }
-  let cameraMoves=0,sourceUpdates=0,selectedData;
-  ctx.fakeMap={resize(){},easeTo(){cameraMoves++},fitBounds(){cameraMoves++},getSource:id=>({setData(value){if(id==='restaurants')sourceUpdates++;else selectedData=value}})};
+  assert.ok(rows.every(r=>r.shop_types.length&&r.shop_types.every(t=>t.trim())));
+  for(const type of ['Bakery','Ramen']){
+    const expected=scope.filter(r=>r.shop_types.includes(type));
+    assert.ok(expected.length>0);
+    input('shop-type',type);assert.equal(count(),expected.length);
+    assert.ok(displayed().every(id=>expected.some(r=>r.id===id)));
+    reset();
+  }
+  if(tokyo){
+    assert.ok(rows.filter(r=>r.cuisine==='Bread').every(r=>r.shop_types.includes('Bakery')));
+    assert.ok(rows.filter(r=>r.cuisine==='Ramen').every(r=>r.shop_types.includes('Ramen')&&!r.shop_types.includes('Bakery')));
+  }
+  let cameraMoves=0,sourceUpdates=0,selectedData,originData,points;
+  const bakery=scope.find(r=>r.shop_types.includes('Bakery'));
+  ctx.fakeMap={getCenter:()=>({lat:bakery.latitude,lng:bakery.longitude}),resize(){},easeTo(){cameraMoves++},fitBounds(){cameraMoves++},getSource:id=>({setData(value){if(id==='restaurants'){sourceUpdates++;points=value}else if(id==='origin')originData=value;else selectedData=value}})};
   ctx.fakeLib={Popup:class{remove(){}setLngLat(){return this}setHTML(){return this}addTo(){return this}},LngLatBounds:class{extend(){return this}}};
   vm.runInContext("map=fakeMap;maplibre=fakeLib;mapReady=true;mapSignature=null;el('app').dataset.view='map';updateMap()",ctx);
   assert.equal(sourceUpdates,1);input('sort','name');assert.equal(sourceUpdates,1,'Sorting must not rebuild the map source');assert.equal(cameraMoves,0);
@@ -88,5 +103,28 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   await vm.runInContext('selectRestaurant(pick)',ctx);assert.ok(vm.runInContext('popup',ctx),'A later pin click must open a new popup');
   const cameraBeforeFilter=cameraMoves;input('max-reviews','0');assert.equal(cameraMoves,cameraBeforeFilter,'Filtering must preserve the map view');
   vm.runInContext("setView('list')",ctx);const updatesBeforeList=sourceUpdates;input('max-reviews','');assert.equal(sourceUpdates,updatesBeforeList,'List filtering should avoid map source work');vm.runInContext("setView('map')",ctx);assert.ok(sourceUpdates>updatesBeforeList);assert.equal(cameraMoves,cameraBeforeFilter);
+  reset();
+  const click=id=>nodes.get(id).listeners.click();
+  let success,failure;
+  ctx.navigator={geolocation:{getCurrentPosition(ok,fail){success=ok;failure=fail}}};
+  click('near');failure({code:1});assert.match(nodes.get('near-status').textContent,/blocked/);
+  assert.equal(count(),scope.length);
+  click('near');click('near');success({coords:bakery});assert.equal(count(),scope.length,'Cancel must ignore delayed GPS');
+  input('shop-type','Bakery');click('near');success({coords:bakery});
+  assert.equal(nodes.get('sort').value,'distance');
+  assert.ok(count()>0&&count()<scope.length);
+  assert.match(nodes.get('body').innerHTML,/class="distance"/);
+  assert.equal(points.features.length,count());
+  assert.equal(originData.coordinates[0],bakery.longitude);
+  const dist=vm.runInContext('visibleRows.map(r=>distances.get(r))',ctx);
+  assert.equal(dist[0],0);assert.ok(dist.every((n,i)=>!i||n>=dist[i-1]));
+  assert.ok(dist.at(-1)<=(tokyo||file==='mexico-city.html'?2000:1609.344));
+  assert.ok(Math.abs(vm.runInContext('metersBetween({latitude:0,longitude:0},{latitude:0,longitude:1})',ctx)-111195)<1);
+  nodes.get('radius').value='all';nodes.get('radius').listeners.change();
+  assert.equal(count(),scope.filter(r=>r.shop_types.includes('Bakery')).length);
+  click('near');assert.equal(originData.features.length,0);assert.equal(nodes.get('shop-type').value,'Bakery');
+  click('search-here');assert.equal(nodes.get('origin-label').textContent,'Search center');
+  assert.equal(originData.coordinates[1],bakery.latitude);
+  reset();assert.equal(count(),scope.length);assert.ok(nodes.get('radius').hidden);
   console.log(file+': data preserved; filters, pagination, sheet and map camera behavior passed');
 }
