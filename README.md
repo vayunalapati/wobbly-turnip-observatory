@@ -1,14 +1,14 @@
 # Wobbly Turnip Observatory
 
-Interactive restaurant directories for San Francisco, New York City, and Mexico City, with price tiers, Google ratings and review counts, and a filterable map. SF/NYC also include numeric Infatuation scores where published. Tokyo adds a Tabelog index with overall scores, review counts and local price tiers. Mexico City includes a November 4–9 trip itinerary with a day-by-day route map.
+Interactive restaurant directories for San Francisco, New York City, and Mexico City, with price tiers, Google ratings and review counts, and a filterable map. SF/NYC also include numeric Infatuation scores where published. Taipei ranks Google Maps listings by review count. Tokyo adds a Tabelog index with overall scores, review counts and local price tiers. Mexico City includes a November 4–9 trip itinerary with a day-by-day route map.
 
-[San Francisco](https://vayunalapati.github.io/wobbly-turnip-observatory/) · [New York City](https://vayunalapati.github.io/wobbly-turnip-observatory/nyc.html) · [Tokyo](https://vayunalapati.github.io/wobbly-turnip-observatory/tokyo.html) · [Mexico City restaurants](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city.html) · [Mexico City itinerary & map](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city/)
+[San Francisco](https://vayunalapati.github.io/wobbly-turnip-observatory/) · [New York City](https://vayunalapati.github.io/wobbly-turnip-observatory/nyc.html) · [Tokyo](https://vayunalapati.github.io/wobbly-turnip-observatory/tokyo.html) · [Taipei](https://vayunalapati.github.io/wobbly-turnip-observatory/taipei.html) · [Mexico City restaurants](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city.html) · [Mexico City itinerary & map](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city/)
 
 On phones, a full-width search, compact score cards, and a native filter sheet keep browsing compact. List/map switching and the city picker stay easy to reach. Lists show 50 entries per page. Addresses, source matching evidence, and review links are available under Details & links. Select a restaurant name to focus it on the map; tapping an individual pin preserves the map view. Nearby locations form clusters that expand when tapped. Individual dots show the view’s primary rating (Tabelog, Infatuation, or Google); clusters show place counts. Click or tap outside a popup to close it. Tokyo Google Maps links search by restaurant name and public address.
 
 ## Nearby restaurants and shop types
 
-Choose your city, then tap **Near me** to sort by straight-line distance. The default search covers one mile in San Francisco and New York or two kilometers in Mexico City and Tokyo. Use the radius menu to widen the search or select **Any distance**. The blue dot marks the search center. Pan the map and tap **Search here** to use the map center without device location. Tap the active location button again to clear it. Filters apply to both views.
+Choose your city, then tap **Near me** to sort by straight-line distance. The default search covers one mile in San Francisco and New York or two kilometers in Mexico City, Taipei and Tokyo. Use the radius menu to widen the search or select **Any distance**. The blue dot marks the search center. Pan the map and tap **Search here** to use the map center without device location. Tap the active location button again to clear it. Filters apply to both views.
 
 The browser requests a single position only after a tap. The site calculates distances in memory and does not save coordinates or include them in links. Map tiles are requested for the visible area. Distances are approximate and do not account for streets or transit.
 
@@ -38,6 +38,12 @@ Mexico City restaurant coverage: all 266 reviews across 11 Infatuation directory
 ## China itinerary
 
 [China · November 13–24, 2026](https://vayunalapati.github.io/wobbly-turnip-observatory/china/) adds a 12-day itinerary with a whole-trip transport map, day-by-day stop maps, two full Hong Kong days, and three nights in the same Wulingyuan hotel. See [the China page notes](china/README.md) for data, map assumptions, and checks.
+
+## Taipei · Google Maps
+
+[Taipei](taipei.html) covers Taipei City’s 12 districts. The default ranking uses Google review count in descending order, breaking ties by star rating. The rating sort is also available. Both metrics have independent, inclusive minimum and maximum filters. No minimum applies to the index. Missing values appear as a dash and remain null in the [download](taipei-google-restaurants.json).
+
+The snapshot combines geographic, street and cuisine searches in English and Traditional Chinese. Taiwan’s [business register](https://data.gov.tw/dataset/9400) helped identify streets for follow-up searches. The index includes dining venues, food stalls, bakeries, cafés and bars with Taipei City addresses. Google place IDs distinguish branches and link to the named location. Google limits search results, so some businesses may be absent. Counts, dates and district totals are in the download.
 
 ## Tokyo · Tabelog
 

@@ -46,3 +46,11 @@ button{transition:background-color .15s,color .15s}tr{transition:background-colo
   .view-switch button{padding-inline:8px}
   .map-tools button{padding-inline:6px}
 }
+
+/* Taipei uses the first score column for Google review volume. */
+#app[data-source=google] th:nth-child(2),#app[data-source=google] td:nth-child(2){display:table-cell}
+#app[data-source=google] .restaurant-select{overflow-wrap:anywhere}
+@media(max-width:700px){
+  #app[data-source=google] td:nth-child(2),#app[data-source=google] td.details-cell{display:block}
+  #app[data-source=google] td:nth-child(4){display:none}
+}
