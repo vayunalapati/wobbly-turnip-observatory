@@ -54,3 +54,32 @@ button{transition:background-color .15s,color .15s}tr{transition:background-colo
   #app[data-source=google] td:nth-child(2),#app[data-source=google] td.details-cell{display:block}
   #app[data-source=google] td:nth-child(4){display:none}
 }
+
+/* Taipei collections */
+.taipei-tabs{display:flex;width:100%;max-width:420px;gap:4px;padding:4px;border-radius:13px;background:#e7ece5}
+.taipei-tabs button{flex:1;min-height:40px;padding:7px 4px;border:none;background:transparent;font-size:14px;font-weight:600;color:#4f6455}
+.taipei-tabs [aria-pressed=true]{color:white;background:var(--green);border-radius:10px;box-shadow:0 1px 3px #203f2c22}
+.picks-guide{font-size:12px;color:#556c5a;max-width:660px;line-height:1.55}
+.picks-guide summary{cursor:pointer;padding:10px 0 3px}
+.picks-guide p{margin:6px 0}
+.range-title{grid-column:1/-1;padding-top:10px;border-top:1px solid var(--line);font-weight:700;font-size:14px}
+.pick-strip{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-bottom:7px;font-size:12px;font-weight:600}
+.pick-strip:empty{display:none}
+.pick-strip>span{display:none}
+.list-rank{display:inline-block;width:fit-content;font-size:12px;line-height:1.5;font-weight:650;padding:3px 8px;color:#395a35;background:#edf4e5;text-decoration:none;border-radius:6px}
+.list-rank:hover{text-decoration:underline}
+.metric-note,.local-name{display:block;color:#617166;line-height:1.4;font-size:12px;margin-top:3px;overflow-wrap:anywhere}
+.local-name{margin-bottom:5px}
+.popup-food{font-size:12px;line-height:1.6;margin:5px 0}
+#app[data-source=google] td:nth-child(2),#app[data-source=google] td:nth-child(3),#app[data-source=google] td:nth-child(4){white-space:nowrap}
+#app[data-source=google] .details-cell{overflow-wrap:anywhere}
+@media(max-width:700px){
+  .taipei-tabs{max-width:none}
+  .pick-strip{margin:0}
+  .pick-strip>span{display:block;margin-left:auto}
+  .local-name{margin:-3px 0 6px}
+  #app[data-source=google] .metric-note{font-size:11px}
+  #app[data-source=google] .controls{row-gap:12px}
+  #app[data-source=google] .controls label{font-size:12px}
+  #app[data-source=google] .sort-control select{font-size:14px}
+}

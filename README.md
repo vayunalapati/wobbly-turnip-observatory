@@ -1,6 +1,6 @@
 # Wobbly Turnip Observatory
 
-Interactive restaurant directories for San Francisco, New York City, and Mexico City, with price tiers, Google ratings and review counts, and a filterable map. SF/NYC also include numeric Infatuation scores where published. Taipei ranks Google Maps listings by review count. Tokyo adds a Tabelog index with overall scores, review counts and local price tiers. Mexico City includes a November 4–9 trip itinerary with a day-by-day route map.
+Interactive restaurant directories for San Francisco, New York City, and Mexico City, with price tiers, Google ratings and review counts, and a filterable map. SF/NYC also include numeric Infatuation scores where published. Taipei combines iFoodie recommendations with a Google Maps directory. Tokyo adds a Tabelog index with overall scores, review counts and local price tiers. Mexico City includes a November 4–9 trip itinerary with a day-by-day route map.
 
 [San Francisco](https://vayunalapati.github.io/wobbly-turnip-observatory/) · [New York City](https://vayunalapati.github.io/wobbly-turnip-observatory/nyc.html) · [Tokyo](https://vayunalapati.github.io/wobbly-turnip-observatory/tokyo.html) · [Taipei](https://vayunalapati.github.io/wobbly-turnip-observatory/taipei.html) · [Mexico City restaurants](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city.html) · [Mexico City itinerary & map](https://vayunalapati.github.io/wobbly-turnip-observatory/mexico-city/)
 
@@ -39,9 +39,13 @@ Mexico City restaurant coverage: all 266 reviews across 11 Infatuation directory
 
 [China · November 13–24, 2026](https://vayunalapati.github.io/wobbly-turnip-observatory/china/) adds a 12-day itinerary with a whole-trip transport map, day-by-day stop maps, two full Hong Kong days, and three nights in the same Wulingyuan hotel. See [the China page notes](china/README.md) for data, map assumptions, and checks.
 
-## Taipei · Google Maps
+## Taipei · iFoodie and Google Maps
 
-[Taipei](taipei.html) covers Taipei City’s 12 districts. The default ranking uses Google review count in descending order, breaking ties by star rating. The rating sort is also available. Both metrics have independent, inclusive minimum and maximum filters. No minimum applies to the index. Missing values appear as a dash and remain null in the [download](taipei-google-restaurants.json).
+[Taipei](taipei.html) opens in **Recommended** with 7,865 ranked places across 12 districts. Each has at least one food blog post and a matched Google listing. This site combines [iFoodie’s Taipei lists](https://ifoodie.tw/best/台北市), using the best available cuisine or district position per place. Ties favor more blog posts, then a higher iFoodie rating. Each rank links to its source list. The combined order is specific to this site.
+
+The December 31, 2026 Taipei snapshot uses 980 pages across district searches and 45 food categories, up to seven pages per category and 67 per district search. We use iFoodie's rating or popularity orders. Positions and availability can change. We linked 7,958 of 10,098 candidate entries to Google places using location, name, address, type and review evidence. Automated matching can miss or misidentify branches.
+
+**All restaurants** retains 25,439 Google listings and starts with the most reviewed. Both collections support independent ranges for ratings, review counts, food blog posts and average spend per person in NT$. iFoodie blog posts can overlap with user reviews. A dash indicates missing data. Individual map pins show the iFoodie rating in Recommended and the Google rating in All restaurants. The [download](taipei-google-restaurants.json) includes both sources where available.
 
 The snapshot combines geographic, street and cuisine searches in English and Traditional Chinese. Taiwan’s [business register](https://data.gov.tw/dataset/9400) helped identify streets for follow-up searches. The index includes dining venues, food stalls, bakeries, cafés and bars with Taipei City addresses. Google place IDs distinguish branches and link to the named location. Google limits search results, so some businesses may be absent. Counts, dates and district totals are in the download.
 

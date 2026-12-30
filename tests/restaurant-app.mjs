@@ -30,6 +30,30 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   const status=node('status'),pagination=node('pagination'),mapCard=node('map-card'),table=node('table');
   const ctx={console,setTimeout:fn=>{fn();return 0},clearTimeout(){},window:{location:{},matchMedia:()=>({matches:true})},document:{addEventListener(type,fn){documentListeners[type]=fn},getElementById(id){if(!nodes.has(id)&&id.startsWith('row-'))nodes.set(id,node(id));return nodes.get(id)},querySelectorAll:s=>s==='[data-page]'?pager:s==='[data-view]'?views:[],querySelector:s=>s==='.table'?table:s==='.page-status'?status:s==='.pagination'?pagination:s==='.map-card'?mapCard:null}};
   vm.createContext(ctx);vm.runInContext(source,ctx);
+  if(taipei){
+    const featured=rows.filter(r=>r.ifoodie?.rank&&r.ifoodie.posts>0);
+    const n=()=>Number(nodes.get('count').textContent.split(' ')[0].replaceAll(',',''));
+    const set=(id,value)=>{nodes.get(id).value=value;nodes.get(id).listeners.input()};
+    assert.equal(featured.length,payload.ifoodie.recommended);
+    assert.equal(n(),featured.length);
+    assert.equal(new Set(featured.map(r=>r.borough)).size,12);
+    assert.equal(new Set(featured.map(r=>r.ifoodie.id)).size,featured.length);
+    assert.equal(nodes.get('sort').value,'picks');
+    assert.ok(vm.runInContext('visibleRows.every((r,i,a)=>!i||comparePicks(a[i-1],r)<=0)',ctx));
+    ctx.pickFood=featured.find(r=>r.ifoodie.rating);
+    assert.equal(vm.runInContext('mapRatingLabel(pickFood)',ctx),ctx.pickFood.ifoodie.rating.toFixed(1));
+    assert.match(vm.runInContext('popupHTML(pickFood)',ctx),/ifoodie.tw\/restaurant/);
+    assert.match(nodes.get('body').innerHTML,/ifoodie.tw\/best/);
+    set('food-min','4');set('food-max','4.8');set('spend-max','600');set('posts-min','3');set('visits-min','4');set('reviews','100');
+    const filtered=featured.filter(({ifoodie:f,google_reviews:g})=>f.rating>=4&&f.rating<=4.8&&f.spend>0&&f.spend<=600&&f.posts>=3&&f.reviews>=4&&g>=100);
+    assert.ok(filtered.length>0);assert.equal(n(),filtered.length);
+    set('sort','budget');assert.ok(vm.runInContext('visibleRows.every((r,i,a)=>!i||a[i-1].ifoodie.spend<=r.ifoodie.spend)',ctx));
+    nodes.get('reset-filters').listeners.click();assert.equal(n(),featured.length);
+    set('q','劉山東');assert.ok(n()>0);assert.match(nodes.get('body').innerHTML,/Liu Shan Dong/);
+    nodes.get('reset-filters').listeners.click();
+    nodes.get('everywhere').listeners.click();
+    assert.equal(n(),rows.length);
+  }
   const rated=rows.find(r=>Number.isFinite(r.latitude)&&Number.isFinite(r.longitude)&&Number.isFinite(tokyo?r.tabelog_rating:(taipei||file==='mexico-city.html')?r.google_rating:r.infatuation_rating));
   ctx.rated=rated;
   const expectedLabel=(tokyo?rated.tabelog_rating:(taipei||file==='mexico-city.html')?rated.google_rating:rated.infatuation_rating).toFixed(tokyo?2:1);
@@ -60,7 +84,7 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
     assert.equal(nodes.get('sort').value,'reviews');
     assert.ok(vm.runInContext('visibleRows.every((r,i,a)=>!i||(a[i-1].google_reviews??-1)>=(r.google_reviews??-1))',ctx));
     assert.doesNotMatch(vm.runInContext('popupHTML(rated)',ctx),/undefined|Infatuation/);
-    assert.match(nodes.get('body').innerHTML,/Google reviews/);
+    assert.match(nodes.get('body').innerHTML,/Google Maps/);
     input('q','台北市大安區');assert.ok(count()>0);const daanCount=count();
     input('q','臺北市大安區');assert.equal(count(),daanCount);reset();
     input('min','4.2');input('max-rating','4.6');input('reviews','500');input('max-reviews','2000');
@@ -112,7 +136,13 @@ for(const [file,datafile] of [['index.html','infatuation-google-restaurants.json
   ctx.fakeMap={getCenter:()=>({lat:bakery.latitude,lng:bakery.longitude}),resize(){},easeTo(){cameraMoves++},fitBounds(){cameraMoves++},getSource:id=>({setData(value){if(id==='restaurants'){sourceUpdates++;points=value}else if(id==='origin')originData=value;else selectedData=value}})};
   ctx.fakeLib={Popup:class{remove(){}setLngLat(){return this}setHTML(){return this}addTo(){return this}},LngLatBounds:class{extend(){return this}}};
   vm.runInContext("map=fakeMap;maplibre=fakeLib;mapReady=true;mapSignature=null;el('app').dataset.view='map';updateMap()",ctx);
-  assert.equal(sourceUpdates,1);input('sort','name');assert.equal(sourceUpdates,1,'Sorting must not rebuild the map source');assert.equal(cameraMoves,0);
+  assert.equal(sourceUpdates,1);
+  if(taipei){
+    nodes.get('picks').listeners.click();assert.equal(points.features.length,payload.ifoodie.recommended);
+    input('posts-min','2');assert.equal(points.features.length,count());reset();
+    nodes.get('everywhere').listeners.click();assert.equal(points.features.length,rows.length);assert.equal(cameraMoves,0);
+  }
+  const beforeSort=sourceUpdates;input('sort','name');assert.equal(sourceUpdates,beforeSort,'Sorting must not rebuild the map source');assert.equal(cameraMoves,0);
   const pick=vm.runInContext('visibleRows.find((r,i)=>i>=50&&i<100&&located(r)).id',ctx);ctx.pick=pick;
   if(tokyo){assert.match(vm.runInContext('popupHTML(visibleRows.find(r=>r.id===pick))',ctx),/Tabelog/);assert.doesNotMatch(vm.runInContext('popupHTML(visibleRows.find(r=>r.id===pick))',ctx),/Infatuation|undefined/)}
   await vm.runInContext('selectRestaurant(pick)',ctx);
